@@ -1,10 +1,10 @@
 Concept
 * [Ideas & Concept](https://github.com/romyjkk/blok-tech-23/wiki/Ideas-&-Concept)
-* [Target Audience]()
-* [Job Stories]()
-* [Requirements]()
-* [Design & Styling]()
-* [Interface]()
+* [Target Audience](https://github.com/romyjkk/blok-tech-23/wiki/Target-Audience)
+* [Job Stories](https://github.com/romyjkk/blok-tech-23/wiki/Job-Stories)
+* [Requirements](https://github.com/romyjkk/blok-tech-23/wiki/Requirements)
+* [Design & Styling](https://github.com/romyjkk/blok-tech-23/wiki/Design-&-Styling)
+* [Interface](https://github.com/romyjkk/blok-tech-23/wiki/Interface)
 
 Configuration
 * [Version Control]()
