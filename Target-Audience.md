@@ -1,1 +1,1 @@
-Mijn doelgroep
+Mijn doelgroep zijn filmliefhebbers tussen de 18 en de 40 jaar.
