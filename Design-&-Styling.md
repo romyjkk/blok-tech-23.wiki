@@ -1,5 +1,7 @@
 Ik had vrij snel de knoop doorgehakt om voor een 'login/signup' feature te gaan. Ik had al wat wireframes gemaakt, die heb ik uitgewerkt tot een design. Ik had een paar variaties in kleur gemaakt:
 
+### Log in
+
 | Rood | Blauw | Lichtpaars | Nog iets lichter paars
 |:----:|:----:|:----:|:----:|
 ![image](https://user-images.githubusercontent.com/98404201/233991049-ac36ccc7-44ef-41ef-8d4c-1f18159df523.png) | ![image](https://user-images.githubusercontent.com/98404201/233991384-0e841964-b2a7-4c8b-bac6-de19586358ba.png) | ![image](https://user-images.githubusercontent.com/98404201/233991681-a8bb73e0-59f2-46ff-a2f1-73352eae6177.png) | ![image](https://user-images.githubusercontent.com/98404201/233991828-aec7bc0e-33b3-4832-a60d-1902514b1d48.png)
