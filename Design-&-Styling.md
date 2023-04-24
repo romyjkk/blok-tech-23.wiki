@@ -9,4 +9,10 @@ Ik had vrij snel de knoop doorgehakt om voor een 'login/signup' feature te gaan.
 
 ### Blauw
 
+| Log in | Sign up |
+|:------:|:-------:|
+![image](https://user-images.githubusercontent.com/98404201/233988020-5735bad0-2658-4f39-9659-69ae96c7784d.png) | ![image](https://user-images.githubusercontent.com/98404201/233988084-bd40ccc1-3b29-4fc5-bb61-1730143add18.png)
+
+
+
 ### Lichtpaars
