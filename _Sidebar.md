@@ -7,7 +7,7 @@ Concept
 * [Interface](https://github.com/romyjkk/blok-tech-23/wiki/Interface)
 
 Configuration
-* [Version Control]()
+* [Version Control](https://github.com/romyjkk/blok-tech-23/wiki/Version-Control)
 * [Local Dev Environment]()
 * [Linters and Standards]()
 * [Deployment]()
