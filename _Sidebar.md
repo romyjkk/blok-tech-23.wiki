@@ -18,7 +18,7 @@ Server-side
 * [Database Structure]()
 
 Client-side
-* [Progressive Enhancement]()
+* [Progressive Enhancement](https://github.com/romyjkk/blok-tech-23/wiki/Progressive-Enhancement)
 * [API's Research]()
 * [Client-side Component]()
 
