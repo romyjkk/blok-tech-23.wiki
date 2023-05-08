@@ -6,3 +6,5 @@ Tijdens mijn stageperiode heb ik met PHPStorm gewerkt. Ik was Visual Studio Code
 
 Ik vind dat de code editor er heel netjes en aantrekkelijk uitziet en je kunt het zelfs nog aanpassen. Het is ook de meest populaire code editor op dit moment.
 Er zijn genoeg extensions te downloaden zodat je het allemaal wat makkelijker voor jezelf kunt maken en je kunt je project via de editor zelf naar Github pushen, wat natuurlijk een stuk makkelijker is dan wanneer je dit via de command line moet doen.
+
+### Sources
