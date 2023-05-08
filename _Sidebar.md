@@ -8,7 +8,7 @@ Concept
 
 Configuration
 * [Version Control](https://github.com/romyjkk/blok-tech-23/wiki/Version-Control)
-* [Local Dev Environment]()
+* [Local Dev Environment](https://github.com/romyjkk/blok-tech-23/wiki/Local-Dev-Environment)
 * [Linters and Standards]()
 * [Deployment]()
 
