@@ -2,9 +2,17 @@
 
 Een linter is een tool die je code analyseert en errors, bugs en styling errors opmerkt en aangeeft. Dit is handig om bugs te fixen en om ervoor te zorgen dat je code consistent blijft. Zo gebruiken sommigen `" "` voor strings, maar anderen `' '`. Dit is bij ESLint in te stellen, waardoor het gecheckt wordt en wanneer je de andere quotes gebruikt je een error krijgt. Het gaat dus vooral om de functionaliteit van de code.
 
-## ESLint
+## [ESLint](https://eslint.org/)
+![image](https://user-images.githubusercontent.com/98404201/236820256-b037c301-9578-43dd-bc8a-2c73b41354e2.png)
+ESLint is 1 van de beste linters op de markt. Je kunt het via de command line gebruiken, wat iets complexer is, maar ook als extension van Visual Studio Code. Ik heb het via de command line geïnstalleerd en daar kreeg ik verschillende vragen over hoe ik mijn code schrijf, wat voor tools ik gebruik, etc. waar de instellingen op aangepast worden. Een voorbeeld is de vraag of ik wel of geen semi-colons `;` gebruikte. Wanneer alle vragen gesteld zijn, maakt hij een bestand binnen je project aan, je kunt kiezen uit verschillende soorten, zelf heb ik voor `.json` gekozen. Dit bestand ziet er als volgt uit:
+![image](https://user-images.githubusercontent.com/98404201/236820010-2e3f5c0a-181d-4992-a69f-192647f66588.png)
+Er zijn nog veel meer instellingen die je toe kunt voegen, maar dit zijn de basics. Je kunt het zelf aanpassen in het bestand, wat heel fijn is, je hoeft het niet helemaal opnieuw te installeren.
 
-## JSLint
+## [JSLint](https://www.jslint.com/)
+![image](https://user-images.githubusercontent.com/98404201/236820371-ad3e9d61-8dba-420d-a684-4657eb385cae.png)
+Net zoals ESLint is JSLint op verschillende manieren te installeren. De makkelijkste manier is natuurlijk via de code editor zelf, als extension:
+![image](https://user-images.githubusercontent.com/98404201/236820717-7be4a9b0-1d3e-4fc7-8aa8-c039d6b7ed75.png)
+Helaas kun je met JSLint geen custom regels toevoegen en kun je ook niks verwijderen. Dat is jammer. Ook ziet de website er niet heel overzichtelijk uit, het was even zoeken waar ik moest zijn.
 
 ## [CSS Lint](http://csslint.net/)
 CSS Lint is een andere linter dan de twee die ik hiervoor heb beschreven. De naam zegt het al, het is een CSS linter. Zelf wil ik dit graag in mijn project gebruiken, omdat mijn CSS vaak rommelig is.
@@ -15,6 +23,17 @@ Je hoeft niks te installeren om deze linter te gebruiken, het is gewoon een webs
 
 Ik heb SCSS code in de tool geplakt, wat natuurlijk nog meer errors geeft omdat er normale CSS wordt verwacht.
 
+### Vergelijken
+Ik heb gekeken naar de drie verschillende linters, nu wil ik ze gaan vergelijken.
+| | ESLint | JSLint | CSS Lint |
+|:----|:------:|:------:|:--------:|
+| Installatie |  Makkelijk | Te doen | N.v.t |
+| Uitgebracht in | 2013 | 2013 | 2011 |
+| Gebruik | Makkelijk | Makkelijk | Makkelijk |
+| Customizable | Ja | Nee | Nee |
+| 
+
+
 # Formatters
 
 Een formatter zorgt ervoor dat je code netjes geformateerd is volgens de syntax van de taal. Zo wordt ervoor gezorgd dat de nesting klopt, waardoor het veel makkelijker te lezen is. Het gaat dus vooral om het uiterlijk van de code.
@@ -22,3 +41,5 @@ Een formatter zorgt ervoor dat je code netjes geformateerd is volgens de syntax 
 ### Sources
 https://en.wikipedia.org/wiki/Lint_(software)
 http://www.semdesigns.com/Products/Formatters/#:~:text=A%20source%20code%20formatter%20accepts,normalized%20case%20for%20identifiers%2C%20etc.
+https://www.uplers.com/blog/front-end-linting-tools-for-web-development/
+https://github.com/jslint-org/jslint#directive-jslint
