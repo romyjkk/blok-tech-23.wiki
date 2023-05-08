@@ -1,4 +1,8 @@
+Er zijn enorm veel code editors waar je in kunt werken. Zelf maak ik gebruik van Visual Studio Code, deze is me aan het begin van m'n opleiding aangeraden en sindsdien ben ik er bijna niet van af gestapt.
+Tijdens mijn stageperiode heb ik met PHPStorm gewerkt. Ik was Visual Studio Code toen gewend, en moest opeens met een ander werken. Zoals de naam al zegt wordt het veel gebruikt voor PHP projecten en was het ook best fijn werken met PHP en de templating engine Twig.
+
 # Visual Studio Code
 ![image](https://user-images.githubusercontent.com/98404201/236811581-7336debe-7372-4bc7-b844-d9bb2bcb0eba.png)
 
-Er zijn genoeg code editors waar je in kunt werken. Zelf maak ik gebruik van Visual Studio Code. Dit is me aan het begin van mijn opleiding aangeraden en sindsdien ben ik er eigenlijk niet vanaf gestapt. Ik vind dat de code editor er heel netjes en aantrekkelijk uitziet en je kunt het zelfs nog aanpassen. Ook zijn er genoeg extensions te downloaden zodat je het allemaal wat makkelijker voor jezelf kunt maken.
+Ik vind dat de code editor er heel netjes en aantrekkelijk uitziet en je kunt het zelfs nog aanpassen. Het is ook de meest populaire code editor op dit moment.
+Er zijn genoeg extensions te downloaden zodat je het allemaal wat makkelijker voor jezelf kunt maken en je kunt je project via de editor zelf naar Github pushen, wat natuurlijk een stuk makkelijker is dan wanneer je dit via de command line moet doen.
