@@ -5,10 +5,9 @@ Mocht je een film verwijdert hebben die je toch nog wilt zien, kun je deze terug
 
 ## Research naar soortgelijke concepten:
 ### Tinder
-* Tinder maakt veel gebruik van intuïtieve symbolen (liken, disliken, super liken, dat soort dingen)
-![image](https://user-images.githubusercontent.com/98404201/233833418-cba6fe20-c2d1-490d-be7a-ebb15a052b93.png)
-* Ik vind het “info” gedeelte (wat je zelf in kunt vullen) een beetje onoverzichtelijk, dat zou denk ik wel beter kunnen:
-![image](https://user-images.githubusercontent.com/98404201/233833425-42d94939-ff03-42c0-b306-9ad5ab8b7b69.png)
+| Tinder maakt veel gebruik van intuïtieve symbolen (liken, disliken, super liken, dat soort dingen) | Ik vind het “info” gedeelte (wat je zelf in kunt vullen) een beetje onoverzichtelijk, dat zou denk ik wel beter kunnen: |
+|:----------:|:-------------:|
+| ![image](https://user-images.githubusercontent.com/98404201/233833418-cba6fe20-c2d1-490d-be7a-ebb15a052b93.png) | ![image](https://user-images.githubusercontent.com/98404201/233833425-42d94939-ff03-42c0-b306-9ad5ab8b7b69.png) |
 
 ### Petfinder
 * Petfinder heeft niet de matching interface als Tinder, maar is toch een soort matching app, je zoekt namelijk een dier om te adopteren.
