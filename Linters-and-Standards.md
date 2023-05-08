@@ -12,6 +12,7 @@ Je hoeft niks te installeren om deze linter te gebruiken, het is gewoon een webs
 | Plak hier je code | Hier zie je alle errors | Hier zie je alle errors maar dan visueel weergeven in je code |
 |:--:|:--:|:--:|
 | ![image](https://user-images.githubusercontent.com/98404201/236818749-75666821-4590-414c-bba6-f47621e92e0a.png) | ![image](https://user-images.githubusercontent.com/98404201/236818434-d1f57133-ea2a-4a03-9f00-6670c96cd382.png) | ![image](https://user-images.githubusercontent.com/98404201/236818515-baf409ca-dac2-434d-bfb0-10179b00df8f.png) |
+
 Ik heb SCSS code in de tool geplakt, wat natuurlijk nog meer errors geeft omdat er normale CSS wordt verwacht.
 
 # Formatters
