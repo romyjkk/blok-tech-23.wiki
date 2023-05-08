@@ -10,6 +10,7 @@ Configuration
 * [Version Control](https://github.com/romyjkk/blok-tech-23/wiki/Version-Control)
 * [Local Dev Environment](https://github.com/romyjkk/blok-tech-23/wiki/Local-Dev-Environment)
 * [Linters and Standards](https://github.com/romyjkk/blok-tech-23/wiki/Linters-and-Standards)
+* [Building Tools]()
 
 Server-side
 * [Templating Engine](https://github.com/romyjkk/blok-tech-23/wiki/Templating-Engine)
