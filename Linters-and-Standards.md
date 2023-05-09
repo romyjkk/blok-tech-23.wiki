@@ -32,9 +32,13 @@ Ik heb gekeken naar de drie verschillende linters, nu wil ik ze gaan vergelijken
 | Gebruik | Makkelijk | Makkelijk | Makkelijk |
 | Customizable | Ja | Nee | Nee |
 
+Ik heb uiteindelijk voor ESLint gekozen. Deze hebben we gezamenlijk geïnstalleerd in de les en het lijkt mij prima te werken. Het is vrij makkelijk om instellingen aan te passen of toe te voegen, zoals bijvoorbeeld het gebruik van `"` of `'`.
+Om de linter te runnen, typ je `npx eslint yourfile.js`. Ik heb een run script gemaakt, genaamd `lint`, die mijn `server.js` bestand door de linter heen haalt. Dat is nu nog het enige JS bestand wat ik gebruik, dus werkt dat prima. Door nu `npm run lint` in mijn console te typen, haalt hij hem door de linter heen.
+
 # Formatters
 
 Een formatter zorgt ervoor dat je code netjes geformateerd is volgens de syntax van de taal. Zo wordt ervoor gezorgd dat de nesting klopt, waardoor het veel makkelijker te lezen is. Het gaat dus vooral om het uiterlijk van de code.
+Er zijn formatters die veel verschillende talen formatteren, maar er zijn ook language specific formatters, die bijvoorbeeld alleen CSS formateren.
 
 ### Sources
 https://en.wikipedia.org/wiki/Lint_(software)
