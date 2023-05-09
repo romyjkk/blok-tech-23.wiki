@@ -44,6 +44,14 @@ Om de linter te runnen, typ je `npx eslint yourfile.js`. Ik heb een run script g
 Een formatter zorgt ervoor dat je code netjes geformateerd is volgens de syntax van de taal. Zo wordt ervoor gezorgd dat de nesting klopt, waardoor het veel makkelijker te lezen is. Het gaat dus vooral om het uiterlijk van de code.
 Er zijn formatters die veel verschillende talen formatteren, maar er zijn ook language specific formatters, die bijvoorbeeld alleen CSS formateren.
 
+## [Prettier](https://prettier.io/)
+Prettier is een code formatter voor veel verschillende talen, waaronder JavaScript, JSON, CSS, SCSS, HTML en nog veel meer. Met een simpele shortcut kun je je file laten formateren, je hoeft je bestand alleen maar op te slaan.
+
+## [Unibeautify](https://unibeautify.com/)
+Unibeautify is nog een formatter die voor verschillende talen geschikt is. Je kunt de formater activeren met een makkelijke shortcut.
+
+Ik heb voor Prettier gekozen, omdat ik die al vaker voorbij heb zien komen. De meesten werken vrijwel hetzelfde, dus voor mij maakt het niet zoveel uit welke ik gebruik. Ik let er meestal zelf op dat de nesting klopt, maar het is wel handig om te hebben voor het geval ik het een keer vergeet/verkeerd doe.
+
 ### Sources
 https://en.wikipedia.org/wiki/Lint_(software)
 http://www.semdesigns.com/Products/Formatters/#:~:text=A%20source%20code%20formatter%20accepts,normalized%20case%20for%20identifiers%2C%20etc.
