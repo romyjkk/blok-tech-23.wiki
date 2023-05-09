@@ -54,7 +54,11 @@ Ik heb voor Prettier gekozen, omdat ik die al vaker voorbij heb zien komen. De m
 
 ### Sources
 [Linters](https://en.wikipedia.org/wiki/Lint_(software))
+
 [Formatters](http://www.semdesigns.com/Products/Formatters/#:~:text=A%20source%20code%20formatter%20accepts,normalized%20case%20for%20identifiers%2C%20etc.)
+
 [Linting tools voor web development](https://www.uplers.com/blog/front-end-linting-tools-for-web-development/)
+
 [JSLint docs](https://github.com/jslint-org/jslint#directive-jslint)
+
 [Verschillende formatters](https://github.com/rishirdua/awesome-code-formatters)
