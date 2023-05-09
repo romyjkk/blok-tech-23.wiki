@@ -4,14 +4,18 @@ Een linter is een tool die je code analyseert en errors, bugs en styling errors 
 
 ## [ESLint](https://eslint.org/)
 ![image](https://user-images.githubusercontent.com/98404201/236820256-b037c301-9578-43dd-bc8a-2c73b41354e2.png)
+
 ESLint is 1 van de beste linters op de markt. Je kunt het via de command line gebruiken, wat iets complexer is, maar ook als extension van Visual Studio Code. Ik heb het via de command line geïnstalleerd en daar kreeg ik verschillende vragen over hoe ik mijn code schrijf, wat voor tools ik gebruik, etc. waar de instellingen op aangepast worden. Een voorbeeld is de vraag of ik wel of geen semi-colons `;` gebruikte. Wanneer alle vragen gesteld zijn, maakt hij een bestand binnen je project aan, je kunt kiezen uit verschillende soorten, zelf heb ik voor `.json` gekozen. Dit bestand ziet er als volgt uit:
 ![image](https://user-images.githubusercontent.com/98404201/236820010-2e3f5c0a-181d-4992-a69f-192647f66588.png)
+
 Er zijn nog veel meer instellingen die je toe kunt voegen, maar dit zijn de basics. Je kunt het zelf aanpassen in het bestand, wat heel fijn is, je hoeft het niet helemaal opnieuw te installeren.
 
 ## [JSLint](https://www.jslint.com/)
 ![image](https://user-images.githubusercontent.com/98404201/236820371-ad3e9d61-8dba-420d-a684-4657eb385cae.png)
+
 Net zoals ESLint is JSLint op verschillende manieren te installeren. De makkelijkste manier is natuurlijk via de code editor zelf, als extension:
 ![image](https://user-images.githubusercontent.com/98404201/236820717-7be4a9b0-1d3e-4fc7-8aa8-c039d6b7ed75.png)
+
 Helaas kun je met JSLint geen custom regels toevoegen en kun je ook niks verwijderen. Dat is jammer. Ook ziet de website er niet heel overzichtelijk uit, het was even zoeken waar ik moest zijn.
 
 ## [CSS Lint](http://csslint.net/)
