@@ -31,8 +31,6 @@ Ik heb gekeken naar de drie verschillende linters, nu wil ik ze gaan vergelijken
 | Uitgebracht in | 2013 | 2013 | 2011 |
 | Gebruik | Makkelijk | Makkelijk | Makkelijk |
 | Customizable | Ja | Nee | Nee |
-| 
-
 
 # Formatters
 
