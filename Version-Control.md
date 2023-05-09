@@ -10,6 +10,24 @@ Een voorbeeld van een version control system is [Git](https://git-scm.com/). Git
 Een voordeel aan Git, is dat er een online platform omheen is gebouwd, Github. Github is de locatie waar kopies van Git repositories geüpload worden, Git is een tool die gebruikt wordt om verschillende versies van aangepaste code te beheren en ze dan over te dragen naar een Git repository.
 Omdat Github om Git heen gebouwd is, hoef je niet alleen in de command line aan de slag. Github heeft een goede GUI, waardoor het makkelijk is om mee te werken. Wanneer je in een team werkt, kun je verschillende branches aanmaken waar je in kunt werken, en daarna een merch request naar de main doen, die gecontroleerd moet worden. Mocht er een 'merge conflict' (wanneer er verschillen in de code zijn) zijn, kun je daar naar kijken en het oplossen voordat alles naar de main branch toegaat. Zo voorkom je dat er code overschreven wordt of dat dingen kapot gaan.
 
+## Installatie
+
+[Git](https://gitforwindows.org/) is via de browser te downloaden. Je kunt de versie checken door in je command line `git --version` te runnen.
+Koppel je Github met Git door eerst je username in te voeren:
+`git config --global user.name "yourusername"`
+En daarna je emailadres:
+`git config --global user.email "email@youremail.com"`
+
+## Gebruik
+
+Er zijn enorm veel verschillende manieren om Git te gebruiken in de command line. De meest voorkomende commands in dit project zijn de volgende:
+* `git init`-> maakt een nieuwe Git repository aan.
+* `git fetch` -> download content vanuit een repository.
+* `git pull` -> fetch content vanuit een repository.
+* `git add .` -> zorgt ervoor dat alle veranderde bestanden in een 'staging area' geplaatst worden.
+* `git commit -m 'message'` -> maakt een snapshot van de veranderingen die in de staging area staan.
+* `git push` -> je lokale repository wordt naar een remote repository gepushed. Tijdens dit project wordt dit gebruikt om de repository op Github te uploaden.
+ 
 ### Sources
 - https://en.wikipedia.org/wiki/Version_control
 - https://git-scm.com/
