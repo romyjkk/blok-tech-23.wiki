@@ -53,7 +53,8 @@ Unibeautify is nog een formatter die voor verschillende talen geschikt is. Je ku
 Ik heb voor Prettier gekozen, omdat ik die al vaker voorbij heb zien komen. De meesten werken vrijwel hetzelfde, dus voor mij maakt het niet zoveel uit welke ik gebruik. Ik let er meestal zelf op dat de nesting klopt, maar het is wel handig om te hebben voor het geval ik het een keer vergeet/verkeerd doe.
 
 ### Sources
-https://en.wikipedia.org/wiki/Lint_(software)
-http://www.semdesigns.com/Products/Formatters/#:~:text=A%20source%20code%20formatter%20accepts,normalized%20case%20for%20identifiers%2C%20etc.
-https://www.uplers.com/blog/front-end-linting-tools-for-web-development/
-https://github.com/jslint-org/jslint#directive-jslint
+[Linters](https://en.wikipedia.org/wiki/Lint_(software))
+[Formatters](http://www.semdesigns.com/Products/Formatters/#:~:text=A%20source%20code%20formatter%20accepts,normalized%20case%20for%20identifiers%2C%20etc.)
+[Linting tools voor web development](https://www.uplers.com/blog/front-end-linting-tools-for-web-development/)
+[JSLint docs](https://github.com/jslint-org/jslint#directive-jslint)
+[Verschillende formatters](https://github.com/rishirdua/awesome-code-formatters)
