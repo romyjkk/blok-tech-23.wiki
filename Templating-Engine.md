@@ -32,6 +32,16 @@ De syntax ziet er vrij ingewikkeld uit:
 Er zijn geen brackets en haakjes te zien, wat het een beetje gek maakt om naar te kijken. Pug kan ook voor andere talen gebruikt worden, dan wordt er soortgelijke syntax gebruikt.
 Zoals in de screenshot hierboven te zien is, wordt er ook gebruik gemaakt van helpers, zoals `if` statements. Die komen volgens mij bij alle templating engines wel terug.
 
+### Vergelijken
+
+| | Handlebars| EJs | Pug |
+|:----|:------:|:------:|:--------:|
+| Installatie |  Makkelijk | Makkelijk | Makkelijk |
+| Uitgebracht in | 2013 | 2015 | 2015 |
+| Gebruik | Makkelijk | Makkelijk | Moeilijk |
+| Populariteit | 1 | 2 | 3 |
+
+
 ### Sources
 
 - [Lijst met templating engines](https://expressjs.com/en/resources/template-engines.html)
