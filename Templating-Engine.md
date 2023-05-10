@@ -39,6 +39,7 @@ Zoals in de screenshot hierboven te zien is, wordt er ook gebruik gemaakt van he
 | Installatie |  Makkelijk | Makkelijk | Makkelijk |
 | Uitgebracht in | 2013 | 2015 | 2015 |
 | Gebruik | Makkelijk | Makkelijk | Moeilijk |
+| Te gebruiken voor andere talen | Nee | Nee | Ja |
 | Populariteit | 1 | 2 | 3 |
 
 
