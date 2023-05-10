@@ -22,5 +22,7 @@ Om mijn leven makkelijker te maken, heb ik een aantal extensions gedownload via 
 - [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) -> Deze extension is niet te gebruiken in dit project, omdat het project niet in de browser runt maar in node. Bij browser projecten is dit zeker een aanrader, wanneer je de veranderde code opslaat, past hij het gelijk aan in de browser, zonder dat je eerst hoeft te refreshen.
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) -> In [Linters and Standards](https://github.com/romyjkk/blok-tech-23/wiki/Linters-and-Standards) komt deze ook aan bod. Prettier is een code formatter die, wanneer je de code opslaat, alles formateerd.
 - [ESlint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) -> In [Linters and Standards](https://github.com/romyjkk/blok-tech-23/wiki/Linters-and-Standards) komt deze ook aan bod. ESLint is een linter die kijkt of er errors of dingen die niet netjes zijn voorkomen in je code. Je kunt zelf instellen waar hij een error voor geeft, zoals bijvoorbeeld wel `;` gebruiken of niet.
+- [Auto Rename Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag) -> Deze extension zorgt ervoor dat, wanneer je een tag verandert, de closing tag gelijk mee verandert.
 
 ### Sources
+- [VSC extensions](https://x-team.com/blog/best-vscode-extensions/)
