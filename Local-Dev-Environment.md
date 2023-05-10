@@ -17,12 +17,18 @@ De achtergrond is grijs maar de kleuren van de code vallen heel goed op, waardoo
 Het thema heet "Theme", en maakt gebruik van de [Theme](https://marketplace.visualstudio.com/items?itemName=tal7aouy.theme) extension.
 
 ### Extensions
-Om mijn leven makkelijker te maken, heb ik een aantal extensions gedownload via de Visual Studio Code marketplace waar ik gebruik van maak.
+Om mijn leven makkelijker te maken, heb ik een aantal extensions gedownload via de Visual Studio Code marketplace waar ik gebruik van maak. Ik had er al een aantal, maar ik heb er nog meer gezocht.
 - [Bracket Pair Colorization Toggler](https://marketplace.visualstudio.com/items?itemName=dzhavat.bracket-pair-toggler) -> Met deze extension kun je matchende brackets makkelijker zien.
 - [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) -> Deze extension is niet te gebruiken in dit project, omdat het project niet in de browser runt maar in node. Bij browser projecten is dit zeker een aanrader, wanneer je de veranderde code opslaat, past hij het gelijk aan in de browser, zonder dat je eerst hoeft te refreshen.
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) -> In [Linters and Standards](https://github.com/romyjkk/blok-tech-23/wiki/Linters-and-Standards) komt deze ook aan bod. Prettier is een code formatter die, wanneer je de code opslaat, alles formateerd.
 - [ESlint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) -> In [Linters and Standards](https://github.com/romyjkk/blok-tech-23/wiki/Linters-and-Standards) komt deze ook aan bod. ESLint is een linter die kijkt of er errors of dingen die niet netjes zijn voorkomen in je code. Je kunt zelf instellen waar hij een error voor geeft, zoals bijvoorbeeld wel `;` gebruiken of niet.
 - [Auto Rename Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag) -> Deze extension zorgt ervoor dat, wanneer je een tag verandert, de closing tag gelijk mee verandert.
+- [Bookmark](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks) -> Met deze extension is het makkelijker om in je code te navigeren.
+- [Colorize](https://marketplace.visualstudio.com/items?itemName=kamikillerto.vscode-colorize) -> Colorize genereert een gekleurde achtergrond wanneer je een kleur gebruikt in je code.
+- [CSS Peek](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek) -> Deze extension werkt helaas niet met Handlebars, maar wel met HTML en EJs. Je kunt hiermee in je HTML code kijken welke CSS erbij hoort.
+- [Regex Previewer](https://marketplace.visualstudio.com/items?itemName=chrmarti.regex) -> Deze extension laat een preview zien wanneer je regular expressions schrijft. Aangezien ik een formulier gebruik bij dit project, leek het mij handig om deze extension vast te installeren.
+- [Turbo Console Log](https://marketplace.visualstudio.com/items?itemName=ChakrounAnas.turbo-console-log) -> Deze extension maakt debuggen een stuk makkelijker door het schrijven van waardevolle log berichten te automatiseren.
+- [VSCode-icons](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons) -> Deze extension verandert de iconen binnen de code editor, van bestanden en mappen.
 
 ### Sources
 - [VSC extensions](https://x-team.com/blog/best-vscode-extensions/)
