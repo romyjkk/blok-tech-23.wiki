@@ -13,12 +13,12 @@ Wanneer je een server-side webapplicatie met een templating engine bouwt, vervan
 
 Voor mijn project moest ik een templating engine gaan kiezen. Ik heb wat research naar een aantal verschillende opties gedaan en ze met elkaar vergeleken, zodat ik de beste kon kiezen.
 
-## [Handlebars](https://handlebarsjs.com/)](https://handlebarsjs.com/)
+## [Handlebars](https://handlebarsjs.com/)
 
 Handlebars is vrij simpel om te gebruiken. Ze gebruiken namelijk veel curly brackets.
 Het is mogelijk om `if` statements te gebruiken, maar er zijn ook andere helpers, zoals `with` en `each`.
 
-## [EJs](https://ejs.co/#promo)](https://ejs.co/#promo)
+## [EJs](https://ejs.co/#promo)
 
 Ik zou EJs persoonlijk minder snel gebruiken, door de syntax. Ze gebruiken namelijk `<?= %>`, wat best veel is om in te typen iedere keer. Het doet me een beetje denken aan PHP, maar zelfs dat heb je sneller uitgetypt: `<?php ?>`.
 Bij EJs maken ze ook gebruik van helpers, dus wat dat betreft lijkt het best op Handlebars.
@@ -34,4 +34,4 @@ Zoals in de screenshot hierboven te zien is, wordt er ook gebruik gemaakt van he
 
 ### Sources
 
-- [Lijst met templating engines](https://expressjs.com/en/resources/template-engines.html)](https://expressjs.com/en/resources/template-engines.html)
+- [Lijst met templating engines](https://expressjs.com/en/resources/template-engines.html)
