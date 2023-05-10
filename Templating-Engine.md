@@ -23,7 +23,7 @@ Het is mogelijk om `if` statements te gebruiken, maar er zijn ook andere helpers
 Ik zou EJs persoonlijk minder snel gebruiken, door de syntax. Ze gebruiken namelijk `<?= %>`, wat best veel is om in te typen iedere keer. Het doet me een beetje denken aan PHP, maar zelfs dat heb je sneller uitgetypt: `<?php ?>`.
 Bij EJs maken ze ook gebruik van helpers, dus wat dat betreft lijkt het best op Handlebars.
 
-## [Pug (formerly Jade](https://pugjs.org/api/getting-started.html)](https://pugjs.org/api/getting-started.html)
+## [Pug (formerly Jade)](https://pugjs.org/api/getting-started.html)
 
 De syntax ziet er vrij ingewikkeld uit:
 
