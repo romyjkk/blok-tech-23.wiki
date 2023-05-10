@@ -19,8 +19,6 @@ Het thema heet "Theme", en maakt gebruik van de [Theme](https://marketplace.visu
 ### Extensions
 Om mijn leven makkelijker te maken, heb ik een aantal extensions gedownload via de Visual Studio Code marketplace waar ik gebruik van maak.
 - [Bracket Pair Colorization Toggler](https://marketplace.visualstudio.com/items?itemName=dzhavat.bracket-pair-toggler) -> Met deze extension kun je matchende brackets makkelijker zien.
-![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/04f32533-98b3-4f30-a502-362e071475e2)
-
 - [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) -> Deze extension is niet te gebruiken in dit project, omdat het project niet in de browser runt maar in node. Bij browser projecten is dit zeker een aanrader, wanneer je de veranderde code opslaat, past hij het gelijk aan in de browser, zonder dat je eerst hoeft te refreshen.
 - [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) -> In [Linters and Standards](https://github.com/romyjkk/blok-tech-23/wiki/Linters-and-Standards) komt deze ook aan bod. Prettier is een code formatter die, wanneer je de code opslaat, alles formateerd.
 - [ESlint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) -> In [Linters and Standards](https://github.com/romyjkk/blok-tech-23/wiki/Linters-and-Standards) komt deze ook aan bod. ESLint is een linter die kijkt of er errors of dingen die niet netjes zijn voorkomen in je code. Je kunt zelf instellen waar hij een error voor geeft, zoals bijvoorbeeld wel `;` gebruiken of niet.
