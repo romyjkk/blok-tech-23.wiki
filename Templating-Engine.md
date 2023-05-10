@@ -13,25 +13,25 @@ Wanneer je een server-side webapplicatie met een templating engine bouwt, vervan
 
 Voor mijn project moest ik een templating engine gaan kiezen. Ik heb wat research naar een aantal verschillende opties gedaan en ze met elkaar vergeleken, zodat ik de beste kon kiezen.
 
-## [[Handlebars](https://handlebarsjs.com/)](https://handlebarsjs.com/)
+## [Handlebars](https://handlebarsjs.com/)](https://handlebarsjs.com/)
 
 Handlebars is vrij simpel om te gebruiken. Ze gebruiken namelijk veel curly brackets.
 Het is mogelijk om `if` statements te gebruiken, maar er zijn ook andere helpers, zoals `with` en `each`.
 
-## [[EJs](https://ejs.co/#promo)](https://ejs.co/#promo)
+## [EJs](https://ejs.co/#promo)](https://ejs.co/#promo)
 
 Ik zou EJs persoonlijk minder snel gebruiken, door de syntax. Ze gebruiken namelijk `<?= %>`, wat best veel is om in te typen iedere keer. Het doet me een beetje denken aan PHP, maar zelfs dat heb je sneller uitgetypt: `<?php ?>`.
 Bij EJs maken ze ook gebruik van helpers, dus wat dat betreft lijkt het best op Handlebars.
 
-## [[Pug (formerly Jade](https://pugjs.org/api/getting-started.html)](https://pugjs.org/api/getting-started.html)
+## [Pug (formerly Jade](https://pugjs.org/api/getting-started.html)](https://pugjs.org/api/getting-started.html)
 
 De syntax ziet er vrij ingewikkeld uit:
 
-[https://github.com/romyjkk/blok-tech-23/assets/98404201/77a4de5d-1b8e-496e-a9ab-33aad1dea03f](https://github.com/romyjkk/blok-tech-23/assets/98404201/77a4de5d-1b8e-496e-a9ab-33aad1dea03f)
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/3fe1b4ee-8fc0-4175-9742-2a3fb0d732e0)
 
 Er zijn geen brackets en haakjes te zien, wat het een beetje gek maakt om naar te kijken. Pug kan ook voor andere talen gebruikt worden, dan wordt er soortgelijke syntax gebruikt.
 Zoals in de screenshot hierboven te zien is, wordt er ook gebruik gemaakt van helpers, zoals `if` statements. Die komen volgens mij bij alle templating engines wel terug.
 
 ### Sources
 
-- [[Lijst met templating engines](https://expressjs.com/en/resources/template-engines.html)](https://expressjs.com/en/resources/template-engines.html)
+- [Lijst met templating engines](https://expressjs.com/en/resources/template-engines.html)](https://expressjs.com/en/resources/template-engines.html)
