@@ -11,6 +11,7 @@ In dit project vul je een inlog/signup formulier in. Je wilt natuurlijk wel feed
 ### Basics - HTML
 
 HTML zelf heeft gelukkig al uitgebreide form elementen, waardoor je met HTML alleen al best veel kunt doen. Je krijgt standaard feedback, afhankelijk van wat er in het formulier ingevuld is. Als een input veld bijvoorbeeld `required` is en er niks ingevuld wordt, krijg je een popup (misschien lelijk, maar het werkt wel) die je verteld dat je iets in moet vullen.
+
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/290c3983-2432-4574-a162-b5dda4988b4d)
 
 Er zijn natuurlijk nog veel meer mogelijkheden.
