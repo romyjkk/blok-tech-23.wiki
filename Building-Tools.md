@@ -7,5 +7,11 @@ Sass is een preprocessor. Een preprocessor is een programma wat input data verwe
 Waarom zou je dit nou gebruiken?
 Hoe groter je project wordt, hoe groter het CSS bestand zal zijn, je kunt niks meer terug vinden. Sass pakt je preprocessed Sass bestand en slaat het op als een normaal CSS bestand die je in je project kunt gebruiken.
 
+### Installatie
+Als je met NPM en Node.js werkt, kun je het op de volgende manier installeren: `npm install -g sass`
+
+### Gebruik
+Sass is met een simpele command te runnen: `sass --watch input.scss output.css`, wat nog simpeler te maken is door een run script van te maken.
+
 ### Sources
 * [Sass](https://sass-lang.com/guide)
