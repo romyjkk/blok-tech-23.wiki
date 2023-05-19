@@ -16,7 +16,7 @@ Configuration
 Server-side
 * [Templating Engine](https://github.com/romyjkk/blok-tech-23/wiki/Templating-Engine)
 * [Application Structure]()
-* [Database Structure]()
+* [Database Structure](https://github.com/romyjkk/blok-tech-23/wiki/Database-Structure)
 
 Client-side
 * [Progressive Enhancement](https://github.com/romyjkk/blok-tech-23/wiki/Progressive-Enhancement)
