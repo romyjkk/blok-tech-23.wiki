@@ -8,6 +8,8 @@ Voor dit project gebruik ik een database om gebruikersinformatie op te slaan. Al
 
 ## MongoDB
 
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/22f0bc16-84c3-41b3-8090-d9bea9773788)
+
 Een aantal handige queries en functions:
 * `$lt` -> Less than
 * `$gt` -> Greater than
