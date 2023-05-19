@@ -1,1 +1,18 @@
-# What is a database?
+De database is waar het wat lastiger voor me werd. Ik heb daarom veel research moeten doen, tutorials moeten kijken en artikelen moeten lezen. Op deze pagina heb ik wat van dit research gedocumenteerd.
+
+# Wat is een database?
+
+Een database is een georganiseerde dataset binnen een computer.
+Ze worden voor van alles gebruikt, zoals de overheid, bedrijven, in de wetenschap maar ook voor privé gebruik.
+Voor dit project gebruik ik een database om gebruikersinformatie op te slaan. Als de gebruiker een account aanmaakt, wordt dat opgeslagen in de database en kan er met dat account ingelogd worden. Het is ook mogelijk om de informatie te veranderen, of het account te verwijderen.
+
+## MongoDB
+
+Een aantal handige queries en functions:
+`$lt` -> Less than
+`$gt` -> Greater than
+`$and` -> And
+`$or` -> Or
+`insertMany()` -> Voegt verschillende data toe aan de database
+`updateMany()` -> Updated de data in de database
+`deleteMany()` -> Verwijdert items uit de database
