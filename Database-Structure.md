@@ -9,10 +9,10 @@ Voor dit project gebruik ik een database om gebruikersinformatie op te slaan. Al
 ## MongoDB
 
 Een aantal handige queries en functions:
-`$lt` -> Less than
-`$gt` -> Greater than
-`$and` -> And
-`$or` -> Or
-`insertMany()` -> Voegt verschillende data toe aan de database
-`updateMany()` -> Updated de data in de database
-`deleteMany()` -> Verwijdert items uit de database
+* `$lt` -> Less than
+* `$gt` -> Greater than
+* `$and` -> And
+* `$or` -> Or
+* `insertMany()` -> Voegt verschillende data toe aan de database
+* `updateMany()` -> Updated de data in de database
+* `deleteMany()` -> Verwijdert items uit de database
