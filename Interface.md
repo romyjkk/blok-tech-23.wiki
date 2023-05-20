@@ -7,3 +7,11 @@ Login             |  Signup
 Questions | Matching | Like page
 :-------------------------:|:----------------------------:|------------------------:
 ![WhatsApp Image 2023-04-21 at 16 18 41 (1)](https://user-images.githubusercontent.com/98404201/233833175-f8759daa-66bd-4e40-be08-97e568fb8e38.jpeg) | ![WhatsApp Image 2023-04-21 at 16 18 41 (2)](https://user-images.githubusercontent.com/98404201/233833180-61f981ae-74d4-4913-9718-008ef2c826e0.jpeg) | ![WhatsApp Image 2023-04-21 at 16 18 41 (3)](https://user-images.githubusercontent.com/98404201/233833179-8adbca66-2b77-485f-9390-55d0b71758c9.jpeg)
+
+Om de flow van de hele app te laten zien, heb ik een flowchart gemaakt. Natuurlijk moet je upgraden naar premium om de letters te kunnen lezen in een export dus hier wat screenshots:
+
+Het begin, wat ik in dit project ga uitwerken (alles met een border eromheen).
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/5e83bfe3-97d3-4f9e-ad59-9cc5ae5b5c17)
+
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/45d7c2be-650b-42e2-ab89-b9c49fabffb7)
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/bf35841b-745c-4c6b-b089-31f1c4190e4c)
