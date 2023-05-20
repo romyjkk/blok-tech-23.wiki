@@ -25,7 +25,7 @@ Een aantal handige queries en functions:
 
 Ik gebruik MongoDB in combinatie met Mongoose. Met Mongoose kun je schema's schrijven voor de documenten in een collection. Een voorbeeld van zo'n schema:
 
-`const userSchema = new mongoose.Schema({
+```const userSchema = new mongoose.Schema({
   username: {
     type: String,
     required: true,
@@ -48,7 +48,7 @@ Ik gebruik MongoDB in combinatie met Mongoose. Met Mongoose kun je schema's schr
     type: String,
     required: true,
   },
-});`
+});```
 
 Van zo'n schema kun je een `model` maken, daar kun je vervolgens wat mee.
 
