@@ -1,4 +1,4 @@
-1. Wanneer ik zoek naar een film om te kijken, wil ik me kunnen registreren/in kunnen loggen bij MovieMatcher, waar ik de perfecte film kan vinden.
+1. _**Wanneer ik zoek naar een film om te kijken, wil ik me kunnen registreren/in kunnen loggen bij MovieMatcher, waar ik de perfecte film kan vinden.**_
 
 2. Wanneer ik zoek naar een film om te kijken, wil ik dat MovieMatcher me een aantal vragen stelt zodat het algoritme weet wat voor films ik wel en niet wil zien.
 
