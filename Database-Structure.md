@@ -20,3 +20,36 @@ Een aantal handige queries en functions:
 * `insertMany()` -> Voegt verschillende data toe aan de database
 * `updateMany()` -> Updated de data in de database
 * `deleteMany()` -> Verwijdert items uit de database
+
+### Mongoose
+
+Ik gebruik MongoDB in combinatie met Mongoose. Met Mongoose kun je schema's schrijven voor de documenten in een collection. Een voorbeeld van zo'n schema:
+
+`const userSchema = new mongoose.Schema({
+  username: {
+    type: String,
+    required: true,
+    trim: true,
+    unique: true,
+    min: 3,
+    max: 20,
+  },
+  date-of-birth: {
+    type: Number,
+    required: true,
+  },
+  email: {
+    type: String,
+    required: true,
+    trim: true,
+    unique: true,
+  },
+  hashed_password: {
+    type: String,
+    required: true,
+  },
+});`
+
+Van zo'n schema kun je een `model` maken, daar kun je vervolgens wat mee.
+
+Het is dus wat makkelijker om met data te werken. Een nadeel is wel dat het wat complexer is om te leren, maar dat is het wel waard.
