@@ -42,7 +42,7 @@ Er zijn een aantal pakketjes die je nodig zult hebben binnen een Node.js project
 
 `express` is een framework voor Node.js, die in dit project gebruikt wordt om de server op te zetten en de routes aan te maken.
 
-### [`express-handlebars](https://www.npmjs.com/package/express-handlebars)
+### [`express-handlebars`](https://www.npmjs.com/package/express-handlebars)
 
 `express-handlebars` is een view engine. Een view engine zorgt ervoor dat je code niet zoveel hoeft te herhalen, je kunt 1 header en footer aanmaken en die plak je dan makkelijk in elke pagina. Ook kun je dynamische data weergeven.
 Een paar andere voorbeelden zijn 
