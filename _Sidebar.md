@@ -25,4 +25,4 @@ Client-side
 Meta
 * [Feedback]()
 * [Process](https://github.com/romyjkk/blok-tech-23/wiki/Process)
-* [Resources]()
+* [Resources](https://github.com/romyjkk/blok-tech-23/wiki/Resources)
