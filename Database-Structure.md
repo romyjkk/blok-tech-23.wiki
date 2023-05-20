@@ -50,6 +50,7 @@ Ik gebruik MongoDB in combinatie met Mongoose. Met Mongoose kun je schema's schr
   },
 });```
 
+
 Van zo'n schema kun je een `model` maken, daar kun je vervolgens wat mee.
 
 Het is dus wat makkelijker om met data te werken. Een nadeel is wel dat het wat complexer is om te leren, maar dat is het wel waard.
