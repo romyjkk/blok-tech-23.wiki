@@ -48,8 +48,8 @@ Ik gebruik MongoDB in combinatie met Mongoose. Met Mongoose kun je schema's schr
     type: String,
     required: true,
   },
-});```
-
+});
+```
 
 Van zo'n schema kun je een `model` maken, daar kun je vervolgens wat mee.
 
