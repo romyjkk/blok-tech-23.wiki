@@ -14,7 +14,7 @@ Configuration
 
 Server-side
 * [Templating Engine](https://github.com/romyjkk/blok-tech-23/wiki/Templating-Engine)
-* [Application]()
+* [Application](https://github.com/romyjkk/blok-tech-23/wiki/Application)
 * [Database Structure](https://github.com/romyjkk/blok-tech-23/wiki/Database-Structure)
 
 Client-side
