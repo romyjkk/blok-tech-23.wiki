@@ -30,9 +30,40 @@ Binnen, bijoorbeeld, `form.scss`, kun je de helpers importeren, zodat je gebruik
 @import "helpers/mixins";
 ```
 
+Een variable bestand kan er als volgt uitzien:
+
+```
+// colors
+
+$primaryColor: #8031E4;
+$secondaryColor: #641AC2;
+$tertiaryColor: #FFFFFF;
+
+// text
+
+$primaryTextColor: #FFFFFF;
+
+// fonts
+
+$primaryFont: 'Antic Didone', 'serif';
+$secondaryFont: 'Antic', 'serif';
+```
+
+Een mixin kan er als volgt uitzien:
+
+```
+@mixin font($size, $weight, $lineheight, $color){
+  font-family: "Mr Jones", sans-serif;
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $lineheight;
+  color: $color;
+}
+```
+
 Met de command `sass --watch input.scss output.css`, gaat sass "watchen". Wanneer je een scss bestand opslaat wordt het vanzelf gecompiled en kun je dezelfde regel code in `main.css` terug vinden, wat natuurlijk een stuk minder overzichtelijk is voor ons mensen, maar dit is alleen zodat het gelezen kan worden door de computer en je ook daadwerkelijk een gestylede pagina krijgt te zien.
 
-Als je elke keer het command `sass --watch input.scss output.css` runt, wordt je er natuurlijk een beetje gek van. Daarom kun je in `package.json` een run-script aanmaken, waarmee het allemaal wat makkelijker wordt. In dit project heb ik het runscript `npm run dev`, die tegelijkertijd de server opstart en sass laat watchen.
+Als je elke keer het command `sass --watch input.scss output.css` runt, wordt je er natuurlijk een beetje gek van. Daarom kun je in `package.json` een run-script aanmaken, waarmee het allemaal wat makkelijker wordt. In dit project heb ik het runscript `npm run dev` aangemaakt, die tegelijkertijd de server opstart en sass laat watchen.
 
 ### Sources
 * [Sass](https://sass-lang.com/guide)
