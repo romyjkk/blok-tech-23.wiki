@@ -48,4 +48,15 @@ Er zijn een aantal pakketjes die je nodig zult hebben binnen een Node.js project
 Een paar andere voorbeelden zijn 
 [EJS](https://ejs.co/), [Pug](https://pugjs.org/api/getting-started.html), [Twig (voor PHP)](https://twig.symfony.com/) of [Django (voor Python)](https://www.djangoproject.com/).
 
-Zoals bijvoorbeeld `nodemon`. `nodemon` zorgt ervoor dat, wanneer je een bestand aanpast en opslaat, je niet de hele server opnieuw op hoeft te starten. Dat scheelt mega veel type werk!
+### [`MongoDB`](https://www.mongodb.com/)
+
+`MongoDB` is de database die voor dit project gebruikt wordt. Lees hier meer over in [Database Structure](https://github.com/romyjkk/blok-tech-23/wiki/Database-Structure).
+
+### [`mongoose`](https://mongoosejs.com/)
+
+`mongoose` maakt het makkelijker om met MongoDB te werken. Lees hier meer over in [Database Structure](https://github.com/romyjkk/blok-tech-23/wiki/Database-Structure).
+
+### [`modemon`](https://www.npmjs.com/package/nodemon)
+
+`nodemon` zorgt ervoor dat, wanneer je een bestand aanpast en opslaat, je niet de hele server opnieuw op hoeft te starten. Dat scheelt mega veel type werk!
+
