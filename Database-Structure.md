@@ -25,7 +25,8 @@ Een aantal handige queries en functions:
 
 Ik gebruik MongoDB in combinatie met Mongoose. Met Mongoose kun je schema's schrijven voor de documenten in een collection. Een voorbeeld van zo'n schema:
 
-```const userSchema = new mongoose.Schema({
+```
+const userSchema = new mongoose.Schema({
   username: {
     type: String,
     required: true,
@@ -34,8 +35,8 @@ Ik gebruik MongoDB in combinatie met Mongoose. Met Mongoose kun je schema's schr
     min: 3,
     max: 20,
   },
-  date-of-birth: {
-    type: Number,
+  dateofbirth: {
+    type: Date,
     required: true,
   },
   email: {
