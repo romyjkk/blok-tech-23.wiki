@@ -17,4 +17,4 @@ Mocht je een film verwijdert hebben die je toch nog wilt zien, kun je deze terug
 
 # Doelgroep
 
-Mijn doelgroep zijn filmliefhebbers tussen de 18 en de 40 jaar.
+Mijn doelgroep zijn filmliefhebbers tussen de 18 en de 60 jaar. Als je er net buiten valt, is dat niet zo'n groot probleem. Onder de 18 worden er gewoon geen 18+ films aangeraden. Zo is het toch een app die door bijna iedereen gebruikt kan worden. Voor de optimale ervaring is het wel fijn om 18+ te zijn, omdat je dan gewoon alles te zien krijgt.
