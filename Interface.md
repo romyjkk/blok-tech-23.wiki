@@ -11,7 +11,7 @@ Questions | Matching | Like page
 Om de flow van de hele app te laten zien, heb ik een flowchart gemaakt. Natuurlijk moet je upgraden naar premium om de letters te kunnen lezen in een export dus hier wat screenshots:
 
 Het begin, wat ik in dit project ga uitwerken (alles met een border eromheen).
-![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/81bc5216-920a-4540-ab80-b63abe50b9d1)
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/a637fbcb-86b4-4a1d-99ef-7432cdcbf575)
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/ba679923-23a0-496b-a5d4-b113fdeb962c)
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/4de4e9a9-cbca-4384-a71d-df1b70bf803b)
 
