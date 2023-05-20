@@ -11,7 +11,28 @@ Hoe groter je project wordt, hoe groter het CSS bestand zal zijn, je kunt niks m
 Als je met NPM en Node.js werkt, kun je het op de volgende manier installeren: `npm install -g sass`
 
 ### Gebruik
-Sass is met een simpele command te runnen: `sass --watch input.scss output.css`, wat nog simpeler te maken is door een run script van te maken.
+Je maakt eerst een `main.scss` bestand, waar je alle scss bestanden aanroept:
+
+```
+@import 'helpers/mixins';
+@import 'helpers/variables';
+@import 'reset';
+@import 'text';
+@import 'structure';
+@import 'header';
+@import 'form';
+@import 'footer';
+```
+Binnen, bijoorbeeld, `form.scss`, kun je de helpers importeren, zodat je gebruik kunt maken van variables en mixins:
+
+```
+@import "helpers/variables";
+@import "helpers/mixins";
+```
+
+Met de command `sass --watch input.scss output.css`, gaat sass "watchen". Wanneer je een scss bestand opslaat wordt het vanzelf gecompiled en kun je dezelfde regel code in `main.css` terug vinden, wat natuurlijk een stuk minder overzichtelijk is voor ons mensen, maar dit is alleen zodat het gelezen kan worden door de computer en je ook daadwerkelijk een gestylede pagina krijgt te zien.
+
+Als je elke keer het command `sass --watch input.scss output.css` runt, wordt je er natuurlijk een beetje gek van. Daarom kun je in `package.json` een run-script aanmaken, waarmee het allemaal wat makkelijker wordt. In dit project heb ik het runscript `npm run dev`, die tegelijkertijd de server opstart en sass laat watchen.
 
 ### Sources
 * [Sass](https://sass-lang.com/guide)
