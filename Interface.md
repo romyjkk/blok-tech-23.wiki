@@ -1,6 +1,6 @@
 # Wireframes
 
-Ik heb de volgende wireframes gemaakt:
+Ik heb de volgende wireframes gemaakt, dit is wat ik zal gaan uitwerken:
 
 Login             |  Signup
 :-------------------------:|:-------------------------:
@@ -14,7 +14,7 @@ Questions | Matching | Like page
 
 Om de flow van de hele app te laten zien, heb ik een flowchart gemaakt. Natuurlijk moet je upgraden naar premium om de letters te kunnen lezen in een export dus hier wat screenshots:
 
-Alle blokken met een border eromheen, ga ik uitwerken.
+Alle blokken met een border eromheen ga ik uitwerken, de rest is er alleen zodat duidelijk is wat het concept is en wellicht worden dit statische pagina's.
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/a637fbcb-86b4-4a1d-99ef-7432cdcbf575)
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/ba679923-23a0-496b-a5d4-b113fdeb962c)
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/4de4e9a9-cbca-4384-a71d-df1b70bf803b)
