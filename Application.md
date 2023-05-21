@@ -60,3 +60,5 @@ Een paar andere voorbeelden zijn
 
 `nodemon` zorgt ervoor dat, wanneer je een bestand aanpast en opslaat, je niet de hele server opnieuw op hoeft te starten. Dat scheelt mega veel type werk!
 
+Er zijn natuurlijk nog veel meer pakketten die gedownload kunnen worden. Ik raad je zeker aan om een kijkje te nemen op de [website](https://www.npmjs.com/) van NPM.
+
