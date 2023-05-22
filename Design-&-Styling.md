@@ -12,4 +12,8 @@ Ik had vrij snel de knoop doorgehakt om voor een 'login/signup' feature te gaan.
 |:----:|:----:|:----:|:----:|
 ![image](https://user-images.githubusercontent.com/98404201/233991133-553740da-1297-42fa-8124-0a9cabe473a4.png) | ![image](https://user-images.githubusercontent.com/98404201/233991504-a80d5dcb-e31a-4af2-b4b7-53bb0ae13a4c.png) | ![image](https://user-images.githubusercontent.com/98404201/233991755-6e2d5d92-bab0-4f13-90f1-69de9f403db2.png) | ![image](https://user-images.githubusercontent.com/98404201/233991898-e81ebfaa-56b6-45ef-8493-272c7cbd42d5.png)
 
-Uiteindelijk heb ik voor de laatste versie gekozen. Mocht het nog veranderen, zal ik deze pagina updaten.
+Uiteindelijk besloot ik dat deze ontwerpen niet zo goed bij mijn concept pasten. Dus heb ik een moodboard gemaakt, waar ik wat inspiratie vandaan kon halen:
+
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/19168965-a71c-4bab-9ead-ad04959ffba4)
+
+De kleuren die het meest voorkomen zijn rood en zwart, kleuren die je tegenkomt n een bioscoop. Daarom leek het mij meer gepast om de app in die kleuren te maken. Mijn doelgroep zijn filmliefhebbers, en welke filmliefhebber gaat er nou nooit naar de bioscoop? Daarnaast, het is het leukst om films in het donker te kijken, daar hoort de kleur zwart natuurlijk het beste bij.
