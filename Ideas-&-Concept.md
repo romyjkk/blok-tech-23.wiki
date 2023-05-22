@@ -3,7 +3,7 @@ Mijn idee is om een "movie matching app" te maken. Door middel van een aantal vr
 De gelikede films kun je terug vinden bij het "like" scherm. Hier kun je een review achter laten, zodat de films waarmee je gematched wordt ook weer aangepast worden. Je kunt de films ook verwijderen.
 Mocht je een film verwijdert hebben die je toch nog wilt zien, kun je deze terug vinden bij het "search" scherm.
 
-## Research naar soortgelijke concepten:
+## Soortgelijke concepten
 ### Tinder
 | Tinder maakt veel gebruik van intuïtieve symbolen (liken, disliken, super liken, dat soort dingen) | Ik vind het “info” gedeelte (wat je zelf in kunt vullen) een beetje onoverzichtelijk, dat zou denk ik wel beter kunnen: |
 |:----------:|:-------------:|
