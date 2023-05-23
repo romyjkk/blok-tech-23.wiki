@@ -18,9 +18,11 @@ Server-side
 * [Database Structure](https://github.com/romyjkk/blok-tech-23/wiki/Database-Structure)
 
 Client-side
+* [ES5 & ES6]()
 * [Progressive Enhancement](https://github.com/romyjkk/blok-tech-23/wiki/Progressive-Enhancement)
-* [API's Research](https://github.com/romyjkk/blok-tech-23/wiki/API's)
-* [Client-side Component]()
+* [API's](https://github.com/romyjkk/blok-tech-23/wiki/API's)
+* [Async + Await]()
+* [Coding Principles]()
 
 Meta
 * [Feedback]()
