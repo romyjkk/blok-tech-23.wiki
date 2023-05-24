@@ -44,4 +44,5 @@ Er zijn nog veel meer code principles, maar die zijn allemaal niet relevant voor
 
 
 # Bronnen
-* https://www.browserstack.com/guide/coding-standards-best-practices#:~:text=Coding%20standards%20are%20a%20set,efficient%20code%20with%20minimal%20errors.
+* [coding standards & best practices](https://www.browserstack.com/guide/coding-standards-best-practices#:~:text=Coding%20standards%20are%20a%20set,efficient%20code%20with%20minimal%20errors.)
+* [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript)
