@@ -16,7 +16,7 @@ Uiteindelijk besloot ik dat deze ontwerpen niet zo goed bij mijn concept pasten.
 
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/19168965-a71c-4bab-9ead-ad04959ffba4)
 
-De kleuren die het meest voorkomen zijn rood en zwart, kleuren die je tegenkomt n een bioscoop. Daarom leek het mij meer gepast om de app in die kleuren te maken. Mijn doelgroep zijn filmliefhebbers, en welke filmliefhebber gaat er nou nooit naar de bioscoop? Daarnaast, het is het leukst om films in het donker te kijken, daar hoort de kleur zwart natuurlijk het beste bij.
+De kleuren die het meest voorkomen zijn rood en zwart, kleuren die je tegenkomt in een bioscoop. Daarom leek het mij meer gepast om de app in die kleuren te maken. Mijn doelgroep zijn filmliefhebbers, en welke filmliefhebber gaat er nou nooit naar de bioscoop? Daarnaast, het is het leukst om films in het donker te kijken, daar hoort de kleur zwart natuurlijk het beste bij.
 
 Uiteindelijk heb ik de onderste ontwerpen gemaakt:
 
