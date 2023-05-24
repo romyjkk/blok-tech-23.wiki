@@ -24,7 +24,7 @@ Uiteindelijk heb ik de onderste ontwerpen gemaakt:
 
 Het rechterontwerp komt meer overeen met het moodboard, omdat de kleur zwart meer naar voren komt. Toch ben ik een groter fan van het linker ontwerp, ik vind de kleur zwart als schaduw mooier. Dus heb ik de rest van de pagina's ook in dat ontwerp uitgewerkt.
 
-| Login | Sign up | Question page | Matching
+| Login | Sign up | Question page | Matching |
 |:-----:|:-------:|:-------------:|:-------:|
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/28bbfd6b-26eb-4b5f-b544-fa13647fdd3e) | 
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/6314de8e-2e53-4cb7-bdb9-a78ab42f1933) | 
