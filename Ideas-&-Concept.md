@@ -15,6 +15,7 @@ Mocht je een film verwijdert hebben die je toch nog wilt zien, kun je deze terug
 * Petfinder heeft niet de matching interface als Tinder, maar is toch een soort matching app, je zoekt namelijk een dier om te adopteren.
 * Het is mogelijk om op heel veel dingen te filtreren, net zoals bij Tinder is het niet heel overzichtelijk maar wel snel.
 * Je kunt duidelijk zien welke dieren er geadopteerd kunnen worden.
+
 ![image](https://user-images.githubusercontent.com/98404201/233833441-2bcac5c6-9a74-47f1-89e6-34cc20e09b6e.png)
 
 # Doelgroep
