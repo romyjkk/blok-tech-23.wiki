@@ -26,7 +26,10 @@ Het rechterontwerp komt meer overeen met het moodboard, omdat de kleur zwart mee
 
 | Login | Sign up | Question page | Matching |
 |:-----:|:-------:|:-------------:|:-------:|
-![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/28bbfd6b-26eb-4b5f-b544-fa13647fdd3e) | 
-![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/6314de8e-2e53-4cb7-bdb9-a78ab42f1933) | 
-![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/f3c7009a-a2db-4a62-88d3-01dc2ad9856c) | 
-![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/f2db9ef9-70db-4ca2-b480-e72690a378bd)
+![Login - dark red](https://github.com/romyjkk/blok-tech-23/assets/98404201/102faf9a-557f-4749-93dc-347f251fc668) | 
+![Signup - dark red](https://github.com/romyjkk/blok-tech-23/assets/98404201/f136daeb-59ef-44db-9afb-0fc5a37691fa) | 
+![Questions - dark red](https://github.com/romyjkk/blok-tech-23/assets/98404201/450895a6-4850-43e2-989f-ee1c3ff99339) | 
+![Matcher - dark red (1)](https://github.com/romyjkk/blok-tech-23/assets/98404201/d535bd74-1150-409c-ba83-148ec148d8f1)
+
+
+
