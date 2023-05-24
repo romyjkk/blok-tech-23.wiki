@@ -1,13 +1,42 @@
 Er zijn enorm veel code editors waar je in kunt werken. Zelf maak ik gebruik van Visual Studio Code, deze is me aan het begin van m'n opleiding aangeraden en sindsdien ben ik er bijna niet van af gestapt.
 Tijdens mijn stageperiode heb ik met PHPStorm gewerkt. Ik was Visual Studio Code toen gewend, en moest opeens met een ander werken. Zoals de naam al zegt wordt het veel gebruikt voor PHP projecten en was het ook best fijn werken met PHP en de templating engine Twig.
 
-# Visual Studio Code
+# [PHPStorm](https://www.jetbrains.com/phpstorm/)
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/469cd980-8a79-4af4-8fad-077de4ad831d)
+
+PHPStorm is perfect om met frameworks, zoals WordPress, en met PHP te werken. Het is geen gratis editor en het is zeker niet goedkoop, maar wanneer je een student bent kun je het wel gratis downloaden 😎
+Wat ik persoonlijk fijn vond aan PHPStorm is de "ruimte". Het klinkt misschien gek, maar het lettertype is klein en daarom voelt het gewoon alsof er meer ruimte voor alles is en dat maakt bijvoorbeeld je mappenstructuur wat overzichtelijker.
+Een voorbeeld van een (persoonlijk) project waar ik tijdens mijn stage aan heb gewerkt:
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/bed46e7d-59c8-44f0-9765-d426c3baa084)
+
+Het nadeel aan PHPstorm vond ik dat je geen live server op kon zetten zoals in VSC. Je moest je browser steeds herladen om veranderingen te zien.
+
+# [Sublime Text](https://www.sublimetext.com/)
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/255fbc25-5428-40b9-8952-eb3ca87bf71e)
+
+Zelf heb ik nooit met Sublime Text gewerkt, dus ik kan over mijn persoonlijke ervaring niks zeggen.
+Een voordeel aan Sublime Text is dat je hem helemaal op je eigen voorkeuren aan kunt passen. Ook is het gebruikersvriendelijk en intuïtief, je hoeft niet zoveel te leren om ermee aan de slag te gaan. Ook schijnt het heel goed te werken met Python. Verder zijn sommige dingen een beetje verwarrend, zoals het installeren van extensies.
+
+# [Visual Studio Code](https://code.visualstudio.com/)
 ![image](https://user-images.githubusercontent.com/98404201/236811581-7336debe-7372-4bc7-b844-d9bb2bcb0eba.png)
 
 Ik vind dat de code editor er heel netjes en aantrekkelijk uitziet en je kunt het zelfs nog aanpassen. Het is ook de meest populaire code editor op dit moment.
 Er zijn genoeg extensions te downloaden zodat je het allemaal wat makkelijker voor jezelf kunt maken en je kunt je project via de editor zelf naar Github pushen, wat natuurlijk een stuk makkelijker is dan wanneer je dit via de command line moet doen.
 
-## Mijn persoonlijke voorkeuren
+# Vergelijken
+
+| | PHPStorm | Sublime Text | Visual Studio Code |
+|:-:|:-:|:-:|:-:|
+| Gratis | Nee | Ja | Ja |
+| Installatie | Makkelijk | Makkelijk | Makkelijk |
+| Intuïtief | Redelijk | Ja | Ja |
+| Aanpasbaar naar persoonlijke voorkeuren | Ja | Ja | Ja |
+| Makkelijk werken met Git | Ja | Niet geweldig | Ja |
+| Extensions installeren | Makkelijk | Makkelijk | Makkelijk |
+
+Alle 3 de editors zijn goede editors. Ik kan bijna alleen maar positieve dingen vinden. Toch gaat mijn persoonlijke voorkeur uit naar Visual Studio Code, wellicht uit gemak, omdat het me aan het begin aangeraden is, maar ook vanwege de verschillende thema's, ingebouwde terminal en het makkelijk installeren van vele extensions.
+
+## Mijn persoonlijke voorkeuren binnen VSC
 
 ### Thema
 Ik wissel best vaak van thema, omdat er zoveel keuze is en ik het fijn vind als de editor er niet saai uit ziet. Momenteel maak ik gebruik van dit thema:
@@ -31,4 +60,7 @@ Om mijn leven makkelijker te maken, heb ik een aantal extensions gedownload via 
 - [VSCode-icons](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons) -> Deze extension verandert de iconen binnen de code editor, van bestanden en mappen.
 
 ### Sources
-- [VSC extensions](https://x-team.com/blog/best-vscode-extensions/)
+* [Pros and Cons PHPStorm](https://www.trustradius.com/products/phpstorm/reviews?qs=pros-and-cons#reviews)
+* [Pros and Cons Sublime Text](https://www.trustradius.com/products/sublime-text/reviews?qs=pros-and-cons#reviews)
+* [Pros and Cons Visual Studio Code](https://www.trustradius.com/products/microsoft-visual-studio-code/reviews?qs=pros-and-cons#reviews)
+* [VSC extensions](https://x-team.com/blog/best-vscode-extensions/)
