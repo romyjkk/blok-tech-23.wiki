@@ -55,6 +55,6 @@ Animatie stond niet tussen de genres, maar er staan wel animatiefilms tussen.
 Ik denk dat, sinds de opkomst van streaming services zoals Netflix, Disney+, HBO, etc, minder mensen fysiek naar de film toe gaan. Het is namelijk veel makkelijker om thuis op de bank een film naar keuze op te starten, binnen een paar minuten kun je namelijk door honderden films scrollen die je kunt gaan kijken. Natuurlijk heeft corona hier ook effect op gehad, toen kon je nieteens naar de film.
 
 # Sources
-* https://blog.gitnux.com/movie-goers-statistics/#:~:text=The%20most%20common%20age%20range,18%20and%2034%20years%20old.
+* [Bioscoop statistieken](https://blog.gitnux.com/movie-goers-statistics/#:~:text=The%20most%20common%20age%20range,18%20and%2034%20years%20old.)
 * [Popular genres](https://www.cloudwards.net/what-the-world-is-watching-by-genre/#:~:text=The%20most%20watched%20movie%20genre%20varies%20by%20region%20and%20country,and%20animated%20films%20and%20shows.)
 * [Meest populaire films per genre](https://www.the-numbers.com/market/genres)
