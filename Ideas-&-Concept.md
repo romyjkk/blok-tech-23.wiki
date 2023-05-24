@@ -26,8 +26,6 @@ Mijn doelgroep zijn alle filmliefhebbers tussen de 18 en de 60 jaar. Als je er b
 
 ## Meest frequente film kijkers
 
-
-
 De leeftijdsgroep die het meest naar de film gaat, zijn mensen tussen de 18 en 34 jaar oud. Dit is in de VS, maar ik denk dat dit ook in Nederland en alle andere landen best accuraat is.
 De meest populaire genres, zijn:
 * Drama;
@@ -54,7 +52,7 @@ Veel populaire films die uitkomen, zijn films in deze genres. Kijk bijvoorbeeld 
 
 Animatie stond niet tussen de genres, maar er staan wel animatiefilms tussen.
 
-Ik denk dat, sinds de opkomst van streaming services zoals Netflix, Disney+, HBO, etc, minder mensen fysiek naar de film toe gaan. Het is namelijk veel makkelijker om thuis op de bank een film naar keuze op te starten, binnen een paar minuten kun je namelijk door honderden films scrollen die je kunt gaan kijken.
+Ik denk dat, sinds de opkomst van streaming services zoals Netflix, Disney+, HBO, etc, minder mensen fysiek naar de film toe gaan. Het is namelijk veel makkelijker om thuis op de bank een film naar keuze op te starten, binnen een paar minuten kun je namelijk door honderden films scrollen die je kunt gaan kijken. Natuurlijk heeft corona hier ook effect op gehad, toen kon je nieteens naar de film.
 
 # Sources
 * https://blog.gitnux.com/movie-goers-statistics/#:~:text=The%20most%20common%20age%20range,18%20and%2034%20years%20old.
