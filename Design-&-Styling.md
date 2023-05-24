@@ -23,3 +23,10 @@ Uiteindelijk heb ik de onderste ontwerpen gemaakt:
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/48c3239d-508d-47e6-b966-9333d33e45b9)
 
 Het rechterontwerp komt meer overeen met het moodboard, omdat de kleur zwart meer naar voren komt. Toch ben ik een groter fan van het linker ontwerp, ik vind de kleur zwart als schaduw mooier. Dus heb ik de rest van de pagina's ook in dat ontwerp uitgewerkt.
+
+| Login | Sign up | Question page | Matching
+|:-----:|:-------:|:-------------:|:-------:|
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/28bbfd6b-26eb-4b5f-b544-fa13647fdd3e) | 
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/6314de8e-2e53-4cb7-bdb9-a78ab42f1933) | 
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/f3c7009a-a2db-4a62-88d3-01dc2ad9856c) | 
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/f2db9ef9-70db-4ca2-b480-e72690a378bd) |
