@@ -28,7 +28,7 @@ Er zijn enorm veel verschillende manieren om Git te gebruiken in de command line
 * `git commit -m 'message'` -> maakt een snapshot van de veranderingen die in de staging area staan.
 * `git push` -> je lokale repository wordt naar een remote repository gepushed. Tijdens dit project wordt dit gebruikt om de repository op Github te uploaden.
  
-### Sources
+# Bronnen
 - [Version control](https://en.wikipedia.org/wiki/Version_control)
 - [Git](https://git-scm.com/)
 - [Git commands](https://lokalise.com/blog/10-git-commands-for-day-to-day-work/?utm_source=google&utm_medium=cpc&utm_campaign=&utm_content=-&utm_term=&gclid=Cj0KCQjw29CRBhCUARIsAOboZbKg6HhrsHx9B2chMcLttGMGkJYKtbP0ZKseap3iE9oag1Dk-ZPVu5QaApsMEALw_wcB)
