@@ -16,7 +16,9 @@ Mocht je een film verwijdert hebben die je toch nog wilt zien, kun je deze terug
 * Het is mogelijk om op heel veel dingen te filtreren, net zoals bij Tinder is het niet heel overzichtelijk maar wel snel.
 * Je kunt duidelijk zien welke dieren er geadopteerd kunnen worden.
 
-![image](https://user-images.githubusercontent.com/98404201/233833441-2bcac5c6-9a74-47f1-89e6-34cc20e09b6e.png)
+![image](https://user-images.githubusercontent.com/98404201/233833441-2bcac5c6-9a74-47f1-89e6-34cc20e09b6e.png) 
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/ab148079-f2cc-4a21-a552-fb1acd6f4a60)
+
 
 # Doelgroep
 
