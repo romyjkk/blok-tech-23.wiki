@@ -32,3 +32,4 @@ Het rechterontwerp komt meer overeen met het moodboard, omdat de kleur zwart mee
 |:----:|:----:|:----:|
 ![Search- dark red](https://github.com/romyjkk/blok-tech-23/assets/98404201/c8abd51a-136b-4e31-be06-abdd6d13488e) | ![Profile - dark red](https://github.com/romyjkk/blok-tech-23/assets/98404201/ec41f614-0850-4079-b802-e2550fdb62e3) | ![Your list - dark red](https://github.com/romyjkk/blok-tech-23/assets/98404201/dee9d4b8-9592-4721-9036-c9c270999153)
 
+Het ontwerp is _mobile-first_, dus heb ik het eerst alleen voor mobiel uitgewerkt.
