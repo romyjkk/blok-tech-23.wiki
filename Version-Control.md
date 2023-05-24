@@ -29,6 +29,7 @@ Er zijn enorm veel verschillende manieren om Git te gebruiken in de command line
 * `git push` -> je lokale repository wordt naar een remote repository gepushed. Tijdens dit project wordt dit gebruikt om de repository op Github te uploaden.
 
 ## Commit messages
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/00a54cda-eccc-49c7-a91e-c3ef2b2b1659)
 
 Goede commit messages zijn belangrijk, vooral als je met een team werkt. Het is eigenlijk een manier van communicatie, tussen teamgenoten.
 Het is belangrijk dat je commit messages aan de volgende kwaliteiten voldoet:
