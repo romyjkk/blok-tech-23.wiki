@@ -65,5 +65,9 @@ Met de command `sass --watch input.scss output.css`, gaat sass "watchen". Wannee
 
 Als je elke keer het command `sass --watch input.scss output.css` runt, wordt je er natuurlijk een beetje gek van. Daarom kun je in `package.json` een run-script aanmaken, waarmee het allemaal wat makkelijker wordt. In dit project heb ik het runscript `npm run dev` aangemaakt, die tegelijkertijd de server opstart en sass laat watchen.
 
+### Waarom Sass?
+
+Als je net zoals mij bent en CSS gewend bent, lijkt het best een opgave om SASS te installeren en alle bestanden op te zetten en de features te gebruiken. Toch is dit het waard. Als ik naar mijn folder structuur kijk en het mapje met styles open, vind ik het er heel netjes uitzien. Elk bestand is redelijk overzichtelijk, ik hoef niet meer zo erg te zoeken naar een bepaalde regel. Als je de [installation guide](https://sass-lang.com/install) volgt en gewoon een beetje gaat spelen, zul je merken dat het eigenlijk wel heel fijn is om te gebruiken. Uiteindelijk zul je niet meer zonder kunnen!
+
 ### Sources
 * [Sass](https://sass-lang.com/guide)
