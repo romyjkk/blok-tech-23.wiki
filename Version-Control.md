@@ -27,8 +27,32 @@ Er zijn enorm veel verschillende manieren om Git te gebruiken in de command line
 * `git add .` -> zorgt ervoor dat alle veranderde bestanden in een 'staging area' geplaatst worden.
 * `git commit -m 'message'` -> maakt een snapshot van de veranderingen die in de staging area staan.
 * `git push` -> je lokale repository wordt naar een remote repository gepushed. Tijdens dit project wordt dit gebruikt om de repository op Github te uploaden.
+
+## Commit messages
+
+Goede commit messages zijn belangrijk, vooral als je met een team werkt. Het is eigenlijk een manier van communicatie, tussen teamgenoten.
+Het is belangrijk dat je commit messages aan de volgende kwaliteiten voldoet:
+* Het moet te begrijpen zijn;
+* Het moet nét genoeg zijn, niet teveel details;
+* Het moet ondubbelzinnig zijn.
+
+Het is handig om vaak te commiten. Op die manier heb je geen commit message nodig die uit teveel informatie bestaat, dan wordt het onoverzichtelijk. Het zou de vraag "Wat gebeurt er wanneer deze veranderingen toegepast worden?" moeten beantwoorden.
+
+Git raadt aan om een commit message op de volgende manier op te bouwen:
+* Een onderwerp;
+* Een beschrijving;
+* Een ticket nummer.
+
+Een onderwerp kan bijvoorbeeld één van de volgende woorden zijn:
+* `fix` -> er is een bug gefixt;
+* `feat` -> er is een nieuwe feature toegevoegd.
+* `BREAKING CHANGE` / `!` -> als dit bij de commit message staat, is bijvoorbeeld een breaking API verandering.
+
+En natuurlijk zijn er nog veel meer mogelijkheden.
  
 # Bronnen
 - [Version control](https://en.wikipedia.org/wiki/Version_control)
 - [Git](https://git-scm.com/)
 - [Git commands](https://lokalise.com/blog/10-git-commands-for-day-to-day-work/?utm_source=google&utm_medium=cpc&utm_campaign=&utm_content=-&utm_term=&gclid=Cj0KCQjw29CRBhCUARIsAOboZbKg6HhrsHx9B2chMcLttGMGkJYKtbP0ZKseap3iE9oag1Dk-ZPVu5QaApsMEALw_wcB)
+* [Meaningful Commit Messages](https://reflectoring.io/meaningful-commit-messages/#:~:text=Commit%20messages%20are%20a%20way,changes%20related%20to%20a%20bug.)
+* [Commit Conventions](https://www.conventionalcommits.org/en/v1.0.0/)
