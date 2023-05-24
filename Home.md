@@ -1,5 +1,5 @@
 # MovieMatcher
-![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/d435af59-64f0-4a44-adcb-e309039863e1)
+![Logo](https://github.com/romyjkk/blok-tech-23/assets/98404201/b251e0d9-ace5-4fed-b5ce-a6ba9e0e2ff4)
 
 Welke film zal ik eens gaan kijken? Deze vraag komt vaak naar boven bij filmliefhebbers. Je hebt waarschijnlijk zin in een waarschijnlijk genre, en trekt er graag de hele avond voor uit. De top 250 van IMDB heb je ondertussen wel gezien, dus wat nu?
 Bij MovieMatcher ben je op het juiste adres! Door een aantal vragen te beantwoorden bereidt het algoritme van deze app een bijna oneindige lijst voor je voor, met alle films die je maar kunt bedenken. Zie je een film die je wilt kijken? Like je hem. Ben je niet geïnteresseerd? Dislike je hem, en past het algoritme zich gelijk aan om je de perfecte aanbevelingen te geven. Heb je een film al gezien? Geen probleem, druk je toch op het "al gezien" knopje!
