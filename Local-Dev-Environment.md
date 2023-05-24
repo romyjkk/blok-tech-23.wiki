@@ -59,7 +59,7 @@ Om mijn leven makkelijker te maken, heb ik een aantal extensions gedownload via 
 - [Turbo Console Log](https://marketplace.visualstudio.com/items?itemName=ChakrounAnas.turbo-console-log) -> Deze extension maakt debuggen een stuk makkelijker door het schrijven van waardevolle log berichten te automatiseren.
 - [VSCode-icons](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons) -> Deze extension verandert de iconen binnen de code editor, van bestanden en mappen.
 
-# Sources
+# Bronnen
 * [Pros and Cons PHPStorm](https://www.trustradius.com/products/phpstorm/reviews?qs=pros-and-cons#reviews)
 * [Pros and Cons Sublime Text](https://www.trustradius.com/products/sublime-text/reviews?qs=pros-and-cons#reviews)
 * [Pros and Cons Visual Studio Code](https://www.trustradius.com/products/microsoft-visual-studio-code/reviews?qs=pros-and-cons#reviews)
