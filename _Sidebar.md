@@ -21,10 +21,8 @@ Client-side
 * [ES5 & ES6](https://github.com/romyjkk/blok-tech-23/wiki/ES5-&-ES6)
 * [Progressive Enhancement](https://github.com/romyjkk/blok-tech-23/wiki/Progressive-Enhancement)
 * [API's](https://github.com/romyjkk/blok-tech-23/wiki/API's)
-* [Async + Await]()
-* [Coding Principles]()
+* [Async + Await](https://github.com/romyjkk/blok-tech-23/wiki/Async---Await)
 
 Meta
-* [Feedback]()
 * [Process](https://github.com/romyjkk/blok-tech-23/wiki/Process)
 * [Resources](https://github.com/romyjkk/blok-tech-23/wiki/Resources)
