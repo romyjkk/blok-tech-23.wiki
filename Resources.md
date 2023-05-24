@@ -1,4 +1,5 @@
 Ik heb verschillende bronnen gebruikt voor dit project. De meeste bronnen komen van:
+
 * Documentatie;
 * Artikelen (zoals MDN web docs);
 * FreeCodeCamp courses;
@@ -9,3 +10,68 @@ Ik heb verschillende bronnen gebruikt voor dit project. De meeste bronnen komen 
 ⃰ Ik heb weleens wat aan ChatGPT gevraagd wanneer ik er écht niet meer uit kwam. Ik heb ook niet alle code gekopieerd, ook heb ik ervoor gezorgd dat ik begreep wat de code deed en dat ik er wat van leerde. Wat ik ook merkte was, nadat ik het gevraagd had, ik wat gerichter kon gaan zoeken, bijvoorbeeld naar bepaalde ingebouwde functies.
 
 # Links
+
+Alle links staan ook in de specifieke pagina's, maar hier zijn ze nog even allemaal op een rij.
+
+* [Tinder](https://tinder.com/nl)
+* [Petfinder](https://www.petfinder.com/)
+* [Bioscoop statistieken](https://blog.gitnux.com/movie-goers-statistics/#:~:text=The%20most%20common%20age%20range,18%20and%2034%20years%20old.)
+* [Popular genres](https://www.cloudwards.net/what-the-world-is-watching-by-genre/#:~:text=The%20most%20watched%20movie%20genre%20varies%20by%20region%20and%20country,and%20animated%20films%20and%20shows.)
+* [Meest populaire films per genre](https://www.the-numbers.com/market/genres)
+
+* [Git](https://git-scm.com/)
+* [Version control](https://en.wikipedia.org/wiki/Version_control)
+* [Git commands](https://lokalise.com/blog/10-git-commands-for-day-to-day-work/?utm_source=google&utm_medium=cpc&utm_campaign=&utm_content=-&utm_term=&gclid=Cj0KCQjw29CRBhCUARIsAOboZbKg6HhrsHx9B2chMcLttGMGkJYKtbP0ZKseap3iE9oag1Dk-ZPVu5QaApsMEALw_wcB)
+* [Meaningful Commit Messages](https://reflectoring.io/meaningful-commit-messages/#:~:text=Commit%20messages%20are%20a%20way,changes%20related%20to%20a%20bug.)
+* [Commit Conventions](https://www.conventionalcommits.org/en/v1.0.0/)
+
+* [PHPStorm](https://www.jetbrains.com/phpstorm/)
+* [Sublime Text](https://www.sublimetext.com/)
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [Theme](https://marketplace.visualstudio.com/items?itemName=tal7aouy.theme)
+* [Bracket Pair Colorization Toggler](https://marketplace.visualstudio.com/items?itemName=dzhavat.bracket-pair-toggler)
+* [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+* [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+* [ESlint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+* [Auto Rename Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag)
+* [Bookmark](https://marketplace.visualstudio.com/items?itemName=alefragnani.Bookmarks)
+* [Colorize](https://marketplace.visualstudio.com/items?itemName=kamikillerto.vscode-colorize)
+* [CSS Peek](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek)
+* [Regex Previewer](https://marketplace.visualstudio.com/items?itemName=chrmarti.regex)
+* [Turbo Console Log](https://marketplace.visualstudio.com/items?itemName=ChakrounAnas.turbo-console-log)
+* [VSCode-icons](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)
+* [VSC extensions](https://x-team.com/blog/best-vscode-extensions/)
+
+* [ESLint](https://eslint.org/)
+* [JSLint](https://www.jslint.com/)
+* [CSS Lint](http://csslint.net/)
+* [Prettier](https://prettier.io/)
+* [Unibeautify](https://unibeautify.com/)
+* [Linters](https://en.wikipedia.org/wiki/Lint_(software))
+* [Formatters](http://www.semdesigns.com/Products/Formatters/#:~:text=A%20source%20code%20formatter%20accepts,normalized%20case%20for%20identifiers%2C%20etc.)
+* [Linting tools voor web development](https://www.uplers.com/blog/front-end-linting-tools-for-web-development/)
+* [JSLint docs](https://github.com/jslint-org/jslint#directive-jslint)
+* [Verschillende formatters](https://github.com/rishirdua/awesome-code-formatters)
+
+* [Sass](https://sass-lang.com/guide)
+
+* [coding standards & best practices](https://www.browserstack.com/guide/coding-standards-best-practices#:~:text=Coding%20standards%20are%20a%20set,efficient%20code%20with%20minimal%20errors.)
+* [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript)
+
+* [Handlebars](https://handlebarsjs.com/)
+* [EJs](https://ejs.co/#promo)
+* [Pug (formerly Jade)](https://pugjs.org/api/getting-started.html)
+* [Lijst met templating engines](https://expressjs.com/en/resources/template-engines.html)
+
+* [Node](https://nodejs.org/en)
+* [express](https://www.npmjs.com/package/express)
+* [express-handlebars](https://www.npmjs.com/package/express-handlebars)
+* [Twig](https://twig.symfony.com/)
+* [Django](https://www.djangoproject.com/)
+* [MongoDB](https://www.mongodb.com/)
+* [mongoose](https://mongoosejs.com/)
+* [modemon](https://www.npmjs.com/package/nodemon)
+* [NPM](https://www.npmjs.com/)
+
+* [Background sync API](https://developer.mozilla.org/en-US/docs/Web/API/Background_Synchronization_API)
+* [Beacon API](https://developer.mozilla.org/en-US/docs/Web/API/Beacon_API)
