@@ -80,3 +80,5 @@ app.post("/signup", (req, res) => {
 `app.get()` wordt voor GET requests gebruikt, `app.post()` voor POST requests. Zoals je kunt zien wordt de pagina eerst gerendered, en daarna wordt er een nieuwe gebruiker aangemaakt en wordt hij naar de database gestuurd:
 
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/09eb94d2-0f19-4a0a-9d2e-17259056ca45)
+
+Het is ook mogelijk om data te verwijderen uit een database, dat doe je met `Model.findOneAndDelete();`.
