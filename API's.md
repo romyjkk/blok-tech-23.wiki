@@ -22,6 +22,20 @@ Een aantal API's die mij wel handig leken voor dit project:
 # Externe API's
 
 Een externe API kiezen leek me wat makkelijker, omdat ik een specifiek concept heb en het daarbij moet passen.
+* [Movie quote API](https://github.com/F4R4N/movie-quote/)
+Ik wilde deze API gebruiken, en op de inlogpagina een random quote uit een film weergeven. Helaas staat de website en documentatie op Heroku, maar tegenwoordig moet je daarvoor betalen en is de website dus niet meer te zien. Ik heb geen idee hoe ik de API kan gebruiken zonder de website.
+* [The Movie Database](https://developer.themoviedb.org/docs)
+Ik heb deze API bekeken omdat het een "movie" database is, dat sluit dus perfect bij mijn concept aan. Er staan hier ook geen quotes in, dus ik weet niet zo goed hoe ik deze database zou gebruiken.
+* [Breaking Bad Quotes API](https://breakingbadquotes.xyz/)
+Naast de movie quote API wil ik deze het liefst gebruiken. Ik heb Breaking Bad de afgelopen tijd namelijk voor het eerst gekeken. Het past alleen niet bij mijn concept, Breaking Bad is een serie en mijn applicatie gaat over films.
+* [Harry Potter API](https://hp-api.onrender.com/)
+Harry Potter is mijn favoriete filmreeks, dus daarom zat ik hier ook al naar te kijken. Er staan helaas geen quotes in, dus weet ik niet hoeveel ik eraan heb.
+* [Trakt API](https://trakt.docs.apiary.io/#reference/lists/list-comments/get-popular-movies)
+Een API met film en TV data
+* [Web Series Quotes](https://github.com/yogeshwaran01/web-series-quotes)
+Nog een quote API maar weer alleen voor series!!
+* [Joke API](https://sv443.net/jokeapi/v2/#wrappers)
+Ook iets leuks, het hoort niet echt bij m'n concept maar het is wel leuk.
 
 ## Wat ik wil gebruiken
 
