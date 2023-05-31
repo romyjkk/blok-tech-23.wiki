@@ -41,6 +41,8 @@ Ook iets leuks, het hoort niet echt bij m'n concept maar het is wel leuk.
 
 Ik heb er uiteindelijk voor gekozen om voor the Movie Database API te gaan. Er is veel documentatie, en er zijn veel tutorials. Ik wilde er graag voor zorgen dat, op de statische matcher pagina, je steeds een andere film te zien krijgt. Eerst standaard, en als er nog tijd is, wanneer je swiped.
 
+
+
 ### Bronnen
 * [Introductions to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
 https://developer.mozilla.org/en-US/docs/Web/API/Background_Synchronization_API
