@@ -7,7 +7,7 @@ Ik heb verschillende bronnen gebruikt voor dit project. De meeste bronnen komen 
 * ChatGPT ⃰
 
 
-⃰ Ik heb weleens wat aan ChatGPT gevraagd wanneer ik er écht niet meer uit kwam. Ik heb ook niet alle code gekopieerd, ook heb ik ervoor gezorgd dat ik begreep wat de code deed en dat ik er wat van leerde. Wat ik ook merkte was, nadat ik het gevraagd had, ik wat gerichter kon gaan zoeken, bijvoorbeeld naar bepaalde ingebouwde functies.
+⃰ Ik heb weleens wat aan ChatGPT gevraagd wanneer ik er écht niet meer uit kwam, of wanneer ik niet wist hoe ik iets moest beschrijven of ik iets niet begreep. Ik heb de code niet rechtstreeks gekopieerd, maar delen geïmplementeerd in mijn project. Natuurlijk heb ik ervoor gezorgd dat ik alles echt begreep en er ook nog eens wat van leerde.
 
 # Links
 
