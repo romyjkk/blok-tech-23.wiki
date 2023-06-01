@@ -34,7 +34,39 @@ Deze API spreekt voor zich, je krijgt een random dad joke. Er waren een aantal a
 Mijn idee was eerst om, op de inlog pagina, quotes uit films neer te zetten. Helaas is de API die hiervoor zorgt, zoals ik hierboven heb toegelicht, niet meer te gebruiken, dus moest ik dit plan schrappen. Ik dacht ook nog aan een API die quotes uit series (zoals bijvoorbeeld de Breaking Bad Quotes API) zou genereren, maar aangezien dit project over FILMS gaan kan dat niet echt.
 
 Dus kwam ik bij het volgende idee: een grap genereren. Dit heb ik weleens eerder bij anderen voorbij zien komen, en het leek mij wel leuk om dit aan mijn project toe te voegen.
-Een deel van mijn feature is het verwijderen van je account. Daar wil je natuurlijk wel iets van een warning voor krijgen, zodat je niet zomaar je account verwijdert. Dus heb ik dat toegevoegd:
+Een deel van mijn feature is het verwijderen van je account. Daar wil je natuurlijk wel iets van een warning voor krijgen, zodat je niet zomaar je account verwijdert. Dus heb ik dat toegevoegd.
+
+Ik had een handige tutorial gevonden van Wes Bos, en heb het op een simpele manier weten te doen. Ik had namelijk eerder ook al wat dingen geprobeerd met andere API's, maar het wilde gewoon niet echt lukken omdat ik geen duidelijke documentatie kon vinden.
+
+Dit is hoe ik de API fetch:
+
+```
+async function fetchTheJoke() {
+  const response = await fetch("https://icanhazdadjoke.com", {
+    headers: {
+      Accept: "application/json",
+    },
+  });
+  return response.json();
+}
+```
+
+Hier zorg ik ervoor dat er een variabele aangemaakt wordt die een joke bevat, en die wordt vervolgens aan het `theJoke` element toegevoegd, wat een `<p>` element is.
+
+```
+async function generateJoke() {
+  const { joke } = await fetchTheJoke();
+  theJoke.textContent = joke;
+}
+```
+
+En als laatste wordt er een `eventListener` aan het knopje toegevoegd
+
+```
+getJoke.addEventListener("click", generateJoke);
+```
+
+Et voilà:
 
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/ad912924-794e-4fa4-b501-afbaeebd6c9b)
 
