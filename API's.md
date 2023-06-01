@@ -26,7 +26,7 @@ Dit kan op twee manieren:
 * `sessionStorage` -> De data word topgeslagen tot de session af is, bijvoorbeeld wanneer het tabblad gesloten wordt. De data gaat niet naar de server toe,
 * `localStorage` -> Doet precies hetzelfde als `sessionStorage`, maar de data blijft opgeslagen wanneer het tabblad gesloten en later weer geopend wordt.
 
-Ik heb besloten om voor de `sessionStorage` te gaan. Om de data nou voor altijd op te slaan lijkt me een beetje onnodig.
+
 
 # Externe API's
 
@@ -37,8 +37,6 @@ Ik wilde deze API gebruiken, en op de inlogpagina een random quote uit een film 
 Naast de movie quote API wil ik deze het liefst gebruiken. Ik heb Breaking Bad de afgelopen tijd namelijk voor het eerst gekeken. Het past alleen niet bij mijn concept, Breaking Bad is een serie en mijn applicatie gaat over films.
 * [Dad joke API](https://icanhazdadjoke.com/) ->
 Deze API spreekt voor zich, je krijgt een random dad joke. Er waren een aantal andere API's die grapjes genereerden, maar daar stonden meestal ook racistische en andere NSFW grapjes tussen, wat me niet zo heel gepast leek voor dit project.
-
-## Wat ik wil gebruiken
 
 Mijn idee was eerst om, op de inlog pagina, quotes uit films neer te zetten. Helaas is de API die hiervoor zorgt, zoals ik hierboven heb toegelicht, niet meer te gebruiken, dus moest ik dit plan schrappen. Ik dacht ook nog aan een API die quotes uit series (zoals bijvoorbeeld de Breaking Bad Quotes API) zou genereren, maar aangezien dit project over FILMS gaan kan dat niet echt.
 
@@ -81,4 +79,5 @@ Et voilà:
 
 ### Bronnen
 * [Introductions to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
+* [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API)
 * [Dad jokes](https://wesbos.com/javascript/13-ajax-and-fetching-data/76-dad-jokes)
