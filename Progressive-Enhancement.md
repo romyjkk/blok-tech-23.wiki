@@ -38,7 +38,26 @@ Toch is dit niet het verste wat je kunt gaan. Het is gebaseerd op de HTML valida
 
 ### Enhancement - JS
 
-Met JavaScript kun je van alles doen, waaronder custom form validation. Je kunt de lengte valideren, functions toevoegen die ervoor zorgen dat alles kleine letters wordt, dat de eerste letter een hoofdletter wordt, dat er speciale tekens gebruikt worden in een wachtwoord etc. Ook kun je 'regular expressions' toevoegen, dat is manier om patronen te beschrijven die een computer kan lezen. Het is een reeks aan letters, cijfers en karakters. Zo kun je er bijvoorbeeld voor zorgen dat een email adres echt klopt, of dat er geen vreemde karakters gebruikt worden in een naam.
+Met JavaScript kun je van alles doen, waaronder custom form validation. Je kunt de lengte valideren, functions toevoegen die ervoor zorgen dat alles kleine letters wordt, dat de eerste letter een hoofdletter wordt, dat er speciale tekens gebruikt worden in een wachtwoord etc. Ook kun je 'regular expressions' toevoegen, dat leg ik een stukje naar onder uit.
+
+Voordat ik form validation heb toegevoegd met JavaScript, heb ik ervoor gezorgd dat het `novalidate` attribuut op mijn formulieren stond. Dit heb ik uiteindelijk op de volgende manier gedaan:
+
+```
+window.addEventListener("DOMContentLoaded", () => {
+  const signupForm = document.getElementById("signup");
+
+  signupForm.setAttribute("novalidate", true);
+});
+
+window.addEventListener("DOMContentLoaded", () => {
+  const loginForm = document.getElementById("login");
+
+  loginForm.setAttribute("novalidate", true);
+});
+
+```
+
+De reden dat er twee `DOMContentLoaded` functies zijn, komt omdat het niet werkte wanneer ik de code in één functie zette. Geen idee waarom, maar dit lost het wel op :)
 
 En dat heb ik ook zeker gedaan. Ik heb de volgende validations toegevoegd:
 * Username -> min 3 en max 20 karakters, required
