@@ -4,6 +4,12 @@
 
 Progressive enhancement is een strategie in webdesign waarbij je ervoor zorgt dat alles sowieso functioneel is op alle browsers en apparaten (HTML). Hierna kun je ervoor gaan zorgen dat alles er netjes uit ziet (CSS), en daarna voeg je extra functionaliteit toe (JS). Als je de JavaScript en CSS weghaalt, moet het dus alsnog leesbaar zijn en moet de functionaliteit werken. Natuurlijk is het lang niet altijd mogelijk om zonder JavaScript dingen te laten werken, maar als je in 2023 op een apparaat zit waar JavaScript niet werkt is het misschien tijd om te upgraden naar iets beters.
 
+## Voorbeelden van progressive enhancement
+
+### Github
+
+### Whatsapp
+
 ## Progressive enhancement in dit project
 
 In dit project vul je een inlog/signup formulier in. Je wilt natuurlijk wel feedback krijgen wanneer je iets verkeerd invoert.
