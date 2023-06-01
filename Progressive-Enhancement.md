@@ -34,7 +34,69 @@ Het is ook mogelijk om te checken of JavaScript werkt op een pagina. Zo niet, ku
 |:-----:|:------:|
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/d66d5d84-c3fa-4093-9474-c345dadbdc1c) | ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/ba621d94-41dd-4219-9371-568222f39f03)
 
+Toch is dit niet het verste wat je kunt gaan. Het is gebaseerd op de HTML validation, dus je kunt er niet voor zorgen dat het wachtwoord een aantal speciale karakters moet bevatten. Daar heb je natuurlijk JavaScript voor nodig!
 
 ### Enhancement - JS
 
 Met JavaScript kun je van alles doen, waaronder custom form validation. Je kunt de lengte valideren, functions toevoegen die ervoor zorgen dat alles kleine letters wordt, dat de eerste letter een hoofdletter wordt, dat er speciale tekens gebruikt worden in een wachtwoord etc. Ook kun je 'regular expressions' toevoegen, dat is manier om patronen te beschrijven die een computer kan lezen. Het is een reeks aan letters, cijfers en karakters. Zo kun je er bijvoorbeeld voor zorgen dat een email adres echt klopt, of dat er geen vreemde karakters gebruikt worden in een naam.
+
+En dat heb ik ook zeker gedaan. Ik heb de volgende validations toegevoegd:
+* Username -> min 3 en max 20 karakters, required
+* Email -> moet overeen komen met het email `regex`, required
+* Age -> number input, min 12 en max 120, required
+* Password -> moet overeen komen met het password `regex` (min 8 en max 50 karakters, een kleine en een hoofdletter, een nummer en een speciaal karakter), required
+
+Verder checked hij nog in de database of gebruiker of het email adres al bestaat. Zo ja, geeft hij een error.
+Bij de inlogpagina hoef je alleen de gebruikersnaam en het wachtwoord in te voeren en als dit niet overeenkomt met de data uit de database, geeft hij een error. Dit is natuurlijk niet mogelijk zonder JavaScript.
+
+Een `regex` (regular expression) is een patroon waar de input aan moet voldoen. Ik heb de volgende gebruikt:
+* email -> `^[-!#$%&'*+/0-9=?A-Z^_a-z{|}~](.?[-!#$%&'*+/0-9=?A-Z^_a-z`{|}~])*@[a-zA-Z0-9](-*.?[a-zA-Z0-9])*.[a-zA-Z](-?[a-zA-Z0-9])+$`. Deze regex zorgt ervoor dat het alleen maar email adressen accepteert. `^` geeft het begin aan, `$` het einde. Een deel van deze regex, `[-!#$%&'*+/0-9=?A-Z^_a-z{|}~]`, is het eerste karakter van het email adress. Je kunt eigenlijk alles invullen, zoals letters (klein en groot), cijfers en speciale karakters.
+* password -> `^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,50}$`. Deze is gelukkig een stuk korter. Een voorbeeld hieruit, `.{8,50}`, betekent dat het minimaal 8 en maximaal 50 karakters moeten zijn. Verder staat er dat er een hoofd en kleine letter in moet staan, een nummer en een speciaal karakter.
+
+Het bovenstaande lijstje komt overeen met het lijstje bij de HTML form validation. Dat komt omdat ik vrijwel dezelfde validations heb toegevoegd, maar de errors nu zelf kan stylen :)
+Hoe laat ik de errors zien? Met een `if` statement in m'n handlebars.
+```
+{{#if error}}
+    <div class="error-container">
+        <p class="error-message">{{ error }}</p>
+    </div>
+{{/if}}
+```
+
+De errors worden in de back-end meegegeven, op de volgende manier:
+
+```
+app.get("/login", checkLogin, (req, res) => {
+  const error = req.session.error;
+  req.session.error = "";
+  res.render("login", { title: "Login", error: error });
+});
+```
+
+Hier wordt het `error` variabele aangemaakt, en binnen het object die naar de pagina gestuurd wordt meegegeven. Het is een lege string, zodat er nog geen error te zien is wanneer je de pagina net laadt.
+
+De errors zijn als volgt gestyled:
+
+```
+.error-container {
+      @include boxshadow(0px 5px 10px);
+      width: 100%;
+      background: $primaryErrorColor;
+      border-radius: 20px;
+      margin-bottom: 1.5rem;
+      padding: 0.5rem 0 0.5rem;
+      display: flex;
+      justify-content: center;
+      .error-message {
+        margin: 0;
+        width: 90%;
+      }
+    }
+```
+
+En het ziet er zo uit:
+
+| Lege input | Wachtwoord is niet sterk genoeg |
+|:----:|:-----:|
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/cce1e081-790a-4c0f-bdc6-1f21e44e19a7) | ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/37c796f0-8500-4180-8b5e-6092ba0fb016)
+
