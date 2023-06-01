@@ -50,8 +50,10 @@ Verder checked hij nog in de database of gebruiker of het email adres al bestaat
 Bij de inlogpagina hoef je alleen de gebruikersnaam en het wachtwoord in te voeren en als dit niet overeenkomt met de data uit de database, geeft hij een error. Dit is natuurlijk niet mogelijk zonder JavaScript.
 
 Een `regex` (regular expression) is een patroon waar de input aan moet voldoen. Ik heb de volgende gebruikt:
-* email -> `^[-!#$%&'*+/0-9=?A-Z^_a-z{|}~](.?[-!#$%&'*+/0-9=?A-Z^_a-z`{|}~])*@[a-zA-Z0-9](-*.?[a-zA-Z0-9])*.[a-zA-Z](-?[a-zA-Z0-9])+$`. Deze regex zorgt ervoor dat het alleen maar email adressen accepteert. `^` geeft het begin aan, `$` het einde. Een deel van deze regex, `[-!#$%&'*+/0-9=?A-Z^_a-z{|}~]`, is het eerste karakter van het email adress. Je kunt eigenlijk alles invullen, zoals letters (klein en groot), cijfers en speciale karakters.
-* password -> `^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,50}$`. Deze is gelukkig een stuk korter. Een voorbeeld hieruit, `.{8,50}`, betekent dat het minimaal 8 en maximaal 50 karakters moeten zijn. Verder staat er dat er een hoofd en kleine letter in moet staan, een nummer en een speciaal karakter.
+* email -> `^[-!#$%&'*+/0-9=?A-Z^_a-z{|}~](.?[-!#$%&'*+/0-9=?A-Z^_a-z`{|}~])*@[a-zA-Z0-9](-*.?[a-zA-Z0-9])*.[a-zA-Z](-?[a-zA-Z0-9])+$`.
+Deze regex zorgt ervoor dat het alleen maar email adressen accepteert. `^` geeft het begin aan, `$` het einde. Een deel van deze regex, `[-!#$%&'*+/0-9=?A-Z^_a-z{|}~]`, is het eerste karakter van het email adress. Je kunt eigenlijk alles invullen, zoals letters (klein en groot), cijfers en speciale karakters.
+* password -> `^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,50}$`.
+Deze is gelukkig een stuk korter. Een voorbeeld hieruit, `.{8,50}`, betekent dat het minimaal 8 en maximaal 50 karakters moeten zijn. Verder staat er dat er een hoofd en kleine letter in moet staan, een nummer en een speciaal karakter.
 
 Het bovenstaande lijstje komt overeen met het lijstje bij de HTML form validation. Dat komt omdat ik vrijwel dezelfde validations heb toegevoegd, maar de errors nu zelf kan stylen :)
 Hoe laat ik de errors zien? Met een `if` statement in m'n handlebars.
