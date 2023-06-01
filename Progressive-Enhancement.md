@@ -7,8 +7,32 @@ Progressive enhancement is een strategie in webdesign waarbij je ervoor zorgt da
 ## Voorbeelden van progressive enhancement
 
 ### Github
+Zonder CSS:
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/0e0c9dfd-4b6a-4c75-8388-07592bce2d65)
+
+Het ziet er niet uit, maar het inlog formulier is makkelijk te vinden.
+
+Zonder JS, wanneer je ingelogd bent:
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/ff8aecc5-5b54-4e6b-9806-432f6caff5e2)
+
+Het inloggen werkt, maar deze pagina blijft laden.
 
 ### Whatsapp
+Zonder JS:
+
+| GIFs | Stickers |
+|:----:|:--------:|
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/cb4966c2-c79a-4856-93b1-1fde6ee02a14) | ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/40b28681-896e-40f1-a27d-6fce26c3c61b)
+
+Verder werkt alles zonder JS!
+
+Zonder CSS:
+
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/882540de-a985-4d4b-a7bd-b0421029b99a)
+
+Het ziet er niet uit, maar het werkt!
+
+Deze applicaties hebben het dus goed gedaan, (bijna) alles werkt nog gewoon!
 
 ## Progressive enhancement in dit project
 
@@ -131,3 +155,5 @@ En het ziet er zo uit:
 
 ### Bronnen
 * [Progressive Enhancement](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
+* [Github]()
+* [Whatsapp]()
