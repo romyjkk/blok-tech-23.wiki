@@ -45,5 +45,5 @@ Ik heb er uiteindelijk voor gekozen om voor the Movie Database API te gaan. Er i
 
 ### Bronnen
 * [Introductions to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
-https://developer.mozilla.org/en-US/docs/Web/API/Background_Synchronization_API
-https://developer.mozilla.org/en-US/docs/Web/API/Beacon_API
+* [The Movie Database API](https://developer.themoviedb.org/docs)
+* [TMDB API - Top rated movies](https://developer.themoviedb.org/reference/movie-top-rated-list)
