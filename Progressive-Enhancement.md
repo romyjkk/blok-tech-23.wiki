@@ -30,8 +30,9 @@ Het ziet er als volgt uit:
 Met CSS kun je het formulier en de pagina eromheen mooi stylen. Maar niet alleen dat, Je kunt namelijk styling geven aan het input field oid door middel van `input:valid` of `input:invalid`. Zo kun je op een betere manier feedback geven en hoef je niet af te hangen van HTML popups.
 Het is ook mogelijk om te checken of JavaScript werkt op een pagina. Zo niet, kun je met een class dingen stylen zoals je wilt wanneer JavaScript uit staat. Als iets zonder JavaScript niet mogelijk is, kun je dat ook aangeven, met een popup oid.
 
-![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/d66d5d84-c3fa-4093-9474-c345dadbdc1c)
-![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/ba621d94-41dd-4219-9371-568222f39f03)
+| Login | Signup |
+|:-----:|:------:|
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/d66d5d84-c3fa-4093-9474-c345dadbdc1c) | ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/ba621d94-41dd-4219-9371-568222f39f03)
 
 
 ### Enhancement - JS
