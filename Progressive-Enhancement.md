@@ -15,11 +15,17 @@ HTML zelf heeft gelukkig al uitgebreide form elementen, waardoor je met HTML all
 
 De HTML form validation die ik toegevoegd heb is als volgt:
 * Username -> min 3 en max 20 karakters, required
-* Email -> email input, required
+* Email -> email input, moet overeen komen met het email `regex`, required
 * Age -> number input, min 12 en max 120, required
-* Password -> input password, min 8 en max 50 karakters, required
+* Password -> password input, `regex` (min 8 en max 50 karakters, een kleine en een hoofdletter, een nummer en een speciaal karakter), required
 
-Dit zijn natuurlijk de basics van de basics, maar dan heb je in ieder geval een vorm van validatie waardoor je geen leeg formulier kunt versturen. Het is wel een stukje minder veilig, omdat je dan geen uitgebreide password validation hebt en het ook geen encrypted wachtwoord wordt.
+Een `regex` (regular expression) is een patroon waar de input aan moet voldoen. Ik heb de volgende gebruikt:
+* email -> "^[-!#$%&'*+/0-9=?A-Z^_a-z{|}~](.?[-!#$%&'*+/0-9=?A-Z^_a-z`{|}~])*@[a-zA-Z0-9](-*.?[a-zA-Z0-9])*.[a-zA-Z](-?[a-zA-Z0-9])+$". (markdown vindt de ``` in het midden niet zo leuk)
+Deze regex zorgt ervoor dat het alleen maar email adressen accepteert. `^` geeft het begin aan, `$` het einde. Een deel van deze regex, `[-!#$%&'*+/0-9=?A-Z^_a-z{|}~]`, is het eerste karakter van het email adress. Je kunt eigenlijk alles invullen, zoals letters (klein en groot), cijfers en speciale karakters.
+* password -> `^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,50}$`.
+Deze is gelukkig een stuk korter. Een voorbeeld hieruit, `.{8,50}`, betekent dat het minimaal 8 en maximaal 50 karakters moeten zijn. Verder staat er dat er een hoofd en kleine letter in moet staan, een nummer en een speciaal karakter.
+
+Dit zijn natuurlijk mega lelijk, maar dan heb je in ieder geval validatie. Het is een stukje minder veilig, omdat geen encrypted wachtwoord wordt.
 
 Het ziet er als volgt uit:
 
@@ -38,7 +44,7 @@ Toch is dit niet het verste wat je kunt gaan. Het is gebaseerd op de HTML valida
 
 ### Enhancement - JS
 
-Met JavaScript kun je van alles doen, waaronder custom form validation. Je kunt de lengte valideren, functions toevoegen die ervoor zorgen dat alles kleine letters wordt, dat de eerste letter een hoofdletter wordt, dat er speciale tekens gebruikt worden in een wachtwoord etc. Ook kun je 'regular expressions' toevoegen, dat leg ik een stukje naar onder uit.
+Met JavaScript kun je van alles doen, waaronder custom form validation. Je kunt de lengte valideren, functions toevoegen die ervoor zorgen dat alles kleine letters wordt, dat de eerste letter een hoofdletter wordt, dat er speciale tekens gebruikt worden in een wachtwoord etc. Ook kun je 'regular expressions' toevoegen.
 
 Voordat ik form validation heb toegevoegd met JavaScript, heb ik ervoor gezorgd dat het `novalidate` attribuut op mijn formulieren stond. Dit heb ik uiteindelijk op de volgende manier gedaan:
 
@@ -69,12 +75,6 @@ En dat heb ik ook zeker gedaan. Ik heb de volgende validations toegevoegd:
 
 Verder checked hij nog in de database of gebruiker of het email adres al bestaat. Zo ja, geeft hij een error.
 Bij de inlogpagina hoef je alleen de gebruikersnaam en het wachtwoord in te voeren en als dit niet overeenkomt met de data uit de database, geeft hij een error. Dit is natuurlijk niet mogelijk zonder JavaScript.
-
-Een `regex` (regular expression) is een patroon waar de input aan moet voldoen. Ik heb de volgende gebruikt:
-* email -> "^[-!#$%&'*+/0-9=?A-Z^_a-z{|}~](.?[-!#$%&'*+/0-9=?A-Z^_a-z`{|}~])*@[a-zA-Z0-9](-*.?[a-zA-Z0-9])*.[a-zA-Z](-?[a-zA-Z0-9])+$". (markdown vindt de ``` in het midden niet zo leuk)
-Deze regex zorgt ervoor dat het alleen maar email adressen accepteert. `^` geeft het begin aan, `$` het einde. Een deel van deze regex, `[-!#$%&'*+/0-9=?A-Z^_a-z{|}~]`, is het eerste karakter van het email adress. Je kunt eigenlijk alles invullen, zoals letters (klein en groot), cijfers en speciale karakters.
-* password -> `^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,50}$`.
-Deze is gelukkig een stuk korter. Een voorbeeld hieruit, `.{8,50}`, betekent dat het minimaal 8 en maximaal 50 karakters moeten zijn. Verder staat er dat er een hoofd en kleine letter in moet staan, een nummer en een speciaal karakter.
 
 Het bovenstaande lijstje komt overeen met het lijstje bij de HTML form validation. Dat komt omdat ik vrijwel dezelfde validations heb toegevoegd, maar de errors nu zelf kan stylen :)
 Hoe laat ik de errors zien? Met een `if` statement in m'n handlebars.
