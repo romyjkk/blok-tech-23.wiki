@@ -128,3 +128,6 @@ En het ziet er zo uit:
 | Lege input | Wachtwoord is niet sterk genoeg |
 |:----:|:-----:|
 ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/cce1e081-790a-4c0f-bdc6-1f21e44e19a7) | ![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/37c796f0-8500-4180-8b5e-6092ba0fb016)
+
+### Bronnen
+* [Progressive Enhancement](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
