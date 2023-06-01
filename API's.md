@@ -19,6 +19,15 @@ Een aantal API's die mij wel handig leken voor dit project:
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API)
 * [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API)
 
+Iets wat heel vervelend aan de signup/inlog formulieren is, is dat wanneer de gebruiker iets invult wat niet aan de criteria voldoet, de pagina opnieuw geladen wordt met een error message. Hierdoor wordt alle form data gewist, wat super vervelend is. Online had ik wat gevonden over de Web Storage API, en nadat m'n klasgenootje hem toegevoegd had en dit probleem bij haar gefixt was, besloot ik me er ook maar in te verdiepen.
+
+De Web Storage API doet wat de naam al zegt, data wordt opgeslagen.
+Dit kan op twee manieren:
+* `sessionStorage` -> De data word topgeslagen tot de session af is, bijvoorbeeld wanneer het tabblad gesloten wordt. De data gaat niet naar de server toe,
+* `localStorage` -> Doet precies hetzelfde als `sessionStorage`, maar de data blijft opgeslagen wanneer het tabblad gesloten en later weer geopend wordt.
+
+Ik heb besloten om voor de `sessionStorage` te gaan. Om de data nou voor altijd op te slaan lijkt me een beetje onnodig.
+
 # Externe API's
 
 Een externe API kiezen leek me wat makkelijker, omdat ik een specifiek concept heb en het daarbij moet passen.
