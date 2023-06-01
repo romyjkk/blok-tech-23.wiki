@@ -22,11 +22,11 @@ Een aantal API's die mij wel handig leken voor dit project:
 # Externe API's
 
 Een externe API kiezen leek me wat makkelijker, omdat ik een specifiek concept heb en het daarbij moet passen.
-* [Movie quote API](https://github.com/F4R4N/movie-quote/)
+* [Movie quote API](https://github.com/F4R4N/movie-quote/) ->
 Ik wilde deze API gebruiken, en op de inlogpagina een random quote uit een film weergeven. Helaas staat de website en documentatie op Heroku, maar tegenwoordig moet je daarvoor betalen en is de website dus niet meer te zien. Ik heb geen idee hoe ik de API kan gebruiken zonder de website.
-* [Breaking Bad Quotes API](https://breakingbadquotes.xyz/)
+* [Breaking Bad Quotes API](https://breakingbadquotes.xyz/) ->
 Naast de movie quote API wil ik deze het liefst gebruiken. Ik heb Breaking Bad de afgelopen tijd namelijk voor het eerst gekeken. Het past alleen niet bij mijn concept, Breaking Bad is een serie en mijn applicatie gaat over films.
-* [Dad joke API](https://icanhazdadjoke.com/)
+* [Dad joke API](https://icanhazdadjoke.com/) ->
 Deze API spreekt voor zich, je krijgt een random dad joke. Er waren een aantal andere API's die grapjes genereerden, maar daar stonden meestal ook racistische en andere NSFW grapjes tussen, wat me niet zo heel gepast leek voor dit project.
 
 ## Wat ik wil gebruiken
