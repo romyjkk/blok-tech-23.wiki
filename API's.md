@@ -24,26 +24,20 @@ Een aantal API's die mij wel handig leken voor dit project:
 Een externe API kiezen leek me wat makkelijker, omdat ik een specifiek concept heb en het daarbij moet passen.
 * [Movie quote API](https://github.com/F4R4N/movie-quote/)
 Ik wilde deze API gebruiken, en op de inlogpagina een random quote uit een film weergeven. Helaas staat de website en documentatie op Heroku, maar tegenwoordig moet je daarvoor betalen en is de website dus niet meer te zien. Ik heb geen idee hoe ik de API kan gebruiken zonder de website.
-* [The Movie Database](https://developer.themoviedb.org/docs)
-Ik heb deze API bekeken omdat het een "movie" database is, dat sluit dus perfect bij mijn concept aan. Er staan hier ook geen quotes in, dus ik weet niet zo goed hoe ik deze database zou gebruiken.
 * [Breaking Bad Quotes API](https://breakingbadquotes.xyz/)
 Naast de movie quote API wil ik deze het liefst gebruiken. Ik heb Breaking Bad de afgelopen tijd namelijk voor het eerst gekeken. Het past alleen niet bij mijn concept, Breaking Bad is een serie en mijn applicatie gaat over films.
-* [Harry Potter API](https://hp-api.onrender.com/)
-Harry Potter is mijn favoriete filmreeks, dus daarom zat ik hier ook al naar te kijken. Er staan helaas geen quotes in, dus weet ik niet hoeveel ik eraan heb.
-* [Trakt API](https://trakt.docs.apiary.io/#reference/lists/list-comments/get-popular-movies)
-Een API met film en TV data
-* [Web Series Quotes](https://github.com/yogeshwaran01/web-series-quotes)
-Nog een quote API maar weer alleen voor series!!
-* [Joke API](https://sv443.net/jokeapi/v2/#wrappers)
-Ook iets leuks, het hoort niet echt bij m'n concept maar het is wel leuk.
+* [Dad joke API](https://icanhazdadjoke.com/)
+Deze API spreekt voor zich, je krijgt een random dad joke. Er waren een aantal andere API's die grapjes genereerden, maar daar stonden meestal ook racistische en andere NSFW grapjes tussen, wat me niet zo heel gepast leek voor dit project.
 
 ## Wat ik wil gebruiken
 
-Ik heb er uiteindelijk voor gekozen om voor the Movie Database API te gaan. Er is veel documentatie, en er zijn veel tutorials. Ik wilde er graag voor zorgen dat, op de statische matcher pagina, je steeds een andere film te zien krijgt. Eerst standaard, en als er nog tijd is, wanneer je swiped.
+Mijn idee was eerst om, op de inlog pagina, quotes uit films neer te zetten. Helaas is de API die hiervoor zorgt, zoals ik hierboven heb toegelicht, niet meer te gebruiken, dus moest ik dit plan schrappen. Ik dacht ook nog aan een API die quotes uit series (zoals bijvoorbeeld de Breaking Bad Quotes API) zou genereren, maar aangezien dit project over FILMS gaan kan dat niet echt.
 
+Dus kwam ik bij het volgende idee: een grap genereren. Dit heb ik weleens eerder bij anderen voorbij zien komen, en het leek mij wel leuk om dit aan mijn project toe te voegen.
+Een deel van mijn feature is het verwijderen van je account. Daar wil je natuurlijk wel iets van een warning voor krijgen, zodat je niet zomaar je account verwijdert. Dus heb ik dat toegevoegd:
 
+![image](https://github.com/romyjkk/blok-tech-23/assets/98404201/ad912924-794e-4fa4-b501-afbaeebd6c9b)
 
 ### Bronnen
 * [Introductions to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
-* [The Movie Database API](https://developer.themoviedb.org/docs)
-* [TMDB API - Top rated movies](https://developer.themoviedb.org/reference/movie-top-rated-list)
+* [Dad jokes](https://wesbos.com/javascript/13-ajax-and-fetching-data/76-dad-jokes)
