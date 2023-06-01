@@ -25,7 +25,7 @@ Deze regex zorgt ervoor dat het alleen maar email adressen accepteert. `^` geeft
 * password -> `^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^&*-]).{8,50}$`.
 Deze is gelukkig een stuk korter. Een voorbeeld hieruit, `.{8,50}`, betekent dat het minimaal 8 en maximaal 50 karakters moeten zijn. Verder staat er dat er een hoofd en kleine letter in moet staan, een nummer en een speciaal karakter.
 
-Dit zijn natuurlijk mega lelijk, maar dan heb je in ieder geval validatie. Het is een stukje minder veilig, omdat geen encrypted wachtwoord wordt.
+Dit is natuurlijk mega lelijk, maar dan heb je in ieder geval validatie. Het is een stukje minder veilig, omdat geen encrypted wachtwoord wordt.
 
 Het ziet er als volgt uit:
 
@@ -34,7 +34,7 @@ Het ziet er als volgt uit:
 ### Enhancement - CSS
 
 Met CSS kun je het formulier en de pagina eromheen mooi stylen. Maar niet alleen dat, Je kunt namelijk styling geven aan het input field oid door middel van `input:valid` of `input:invalid`. Zo kun je op een betere manier feedback geven en hoef je niet af te hangen van HTML popups.
-Het is ook mogelijk om te checken of JavaScript werkt op een pagina. Zo niet, kun je met een class dingen stylen zoals je wilt wanneer JavaScript uit staat. Als iets zonder JavaScript niet mogelijk is, kun je dat ook aangeven, met een popup oid.
+Het is ook mogelijk om te checken of JavaScript werkt op een pagina. Zo niet, kun je met een class dingen stylen zoals je wilt wanneer JavaScript uit staat. Als iets zonder JavaScript niet mogelijk is, kun je dat ook aangeven, met een popup oid. Voor dit project leek mij dit niet nodig, het is wel fijn om live feedback te krijgen in de vorm van een border die met CSS is toegevoegd, ook wanneer je met JavaScript validation te zien krijgt.
 
 | Invalid | Valid|
 |:-----:|:------:|
