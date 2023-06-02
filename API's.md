@@ -117,3 +117,4 @@ Et voilà:
 * [Introductions to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
 * [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
 * [Dad jokes](https://wesbos.com/javascript/13-ajax-and-fetching-data/76-dad-jokes)
+* [ChatGPT](https://chat.openai.com/)
