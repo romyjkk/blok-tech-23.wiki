@@ -109,4 +109,4 @@ Client-side Component
 Overig
 * [ChatGPT](https://chat.openai.com/)
 * Mijn klasgenoten, [Quinesha](https://github.com/Quinesha/myApp) en [Sena](https://github.com/Sensinki).We hebben veel samen besproken.
-* Mijn docenten, [Ivo](https://github.com/ivo-online), Janno en [Michael](https://github.com/emkern).
+* Mijn docenten, [Ivo](https://github.com/ivo-online), Janno en [Michael](https://github.com/emkern). Ik heb regelmatig dingen van hun geleerd en hulp gehad.
