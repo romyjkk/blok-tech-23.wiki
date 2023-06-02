@@ -57,6 +57,12 @@ En dit is de `visible` class in m'n CSS:
 ```
 
 Met deze code wordt er dus voor gezorgd dat het element op een mooie manier in beeld komt.
+Het resultaat:
+
+![intersectionobserver1](https://github.com/romyjkk/blok-tech-23/assets/98404201/5ca4a874-0637-4ab2-abdb-b7b88b4bc5ea)
+
+Nog een ander voorbeeld, van een lijst. Naar boven is het mooier omdat naar beneden de navigatie in de weg zit:
+![intersectionobserver2](https://github.com/romyjkk/blok-tech-23/assets/98404201/ca125a74-8e5c-4cc9-9411-b0b2c9ffd530)
 
 # Externe API's
 
