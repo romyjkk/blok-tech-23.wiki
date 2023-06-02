@@ -12,21 +12,51 @@ Client-side API's zijn bovenop de taal gebouwd. Ze vallen meestal in één van t
 
 Het is de bedoeling dat ik voor dit project een Web API en een externe API gebruik. Ik begon met een Web API, omdat het me lastiger leek om er één te kiezen.
 Een aantal API's die mij wel handig leken voor dit project:
-* [Credential Management API](https://developer.mozilla.org/en-US/docs/Web/API/Credential_Management_API)
-* [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/API/Fullscreen_API)
-* [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
-* [Pointer Events API](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events)
-* [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API)
-* [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API)
+* [Credential Management API](https://developer.mozilla.org/en-US/docs/Web/API/Credential_Management_API) -> laat een website wachtwoorden opslaan en ophalen.
+* [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) -> Hiermee kun je asynchroon veranderingen in het kruispunt met een element of een element binnen een vieuwpoort observeren. Ik weet niet hoe ik het beter kan uitleggen maar je kunt er wel, bijvoorbeeld, mooie lijsten maken waarbij het scrollen er mooi uitziet.
+* [Vibration API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API) -> Hiermee kun je fysieke feedback in de vorm van het laten trillen van de telefoon naar de gebruiker sturen. Leek me leuk om aan het formulier toe te voegen, maar omdat je er alleen op een laptop/computer naar kijkt heeft het niet zoveel zin.
+* [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) -> Hiermee kun je key/value pairs opslaan, zoals in dit geval uit een formulier. Deze wilde ik eerst gebruiken, omdat ik er dan voor zou kunnen zorgen dat, wanneer je pagina herladen wordt omdat je een error message krijgt, de data in het formulier in het formulier blijft staan. Helaas is dit mij niet gelukt en heb ik toch voor een ander gekozen.
 
-Iets wat heel vervelend aan de signup/inlog formulieren is, is dat wanneer de gebruiker iets invult wat niet aan de criteria voldoet, de pagina opnieuw geladen wordt met een error message. Hierdoor wordt alle form data gewist, wat super vervelend is. Online had ik wat gevonden over de Web Storage API, en nadat m'n klasgenootje hem toegevoegd had en dit probleem bij haar gefixt was, besloot ik me er ook maar in te verdiepen.
+Na een hele lange avond waarin ik van alles met de Web Storage API geprobeerd heb, heb ik ervoor gekozen om voor de Intersection Observer API te gaan. Ik ben er niet zo blij mee als ik zou zijn met de Web Storage API, maar goed, ik moet het er maar mee doen.
 
-De Web Storage API doet wat de naam al zegt, data wordt opgeslagen.
-Dit kan op twee manieren:
-* `sessionStorage` -> De data word topgeslagen tot de session af is, bijvoorbeeld wanneer het tabblad gesloten wordt. De data gaat niet naar de server toe,
-* `localStorage` -> Doet precies hetzelfde als `sessionStorage`, maar de data blijft opgeslagen wanneer het tabblad gesloten en later weer geopend wordt.
+Een voorbeeld van hoe je het gebruikt:
+```
+document.addEventListener("DOMContentLoaded", () => {
+  const section = document.querySelector(".container");
 
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+      } else {
+        entry.target.classList.remove("visible");
+      }
+    });
+  });
+  observer.observe(section);
+});
+```
 
+In dit voorbeeld wordt er, wanneer de DOM volledig geladen is, een nieuwe `IntersectionObserver` aangemaakt. Hij zorgt ervoor dat, wanneer het element in beeld komt, de class `visible` wordt toegevoegd. Dit is de class die al op het element zit:
+
+```
+ .animate {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s ease, transform 1s ease;
+  }
+```
+
+En dit is de `visible` class in m'n CSS:
+
+```
+ .visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+```
+
+Met deze code wordt er dus voor gezorgd dat het element op een mooie manier in beeld komt.
 
 # Externe API's
 
@@ -79,5 +109,5 @@ Et voilà:
 
 ### Bronnen
 * [Introductions to web APIs](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction)
-* [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API)
+* [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
 * [Dad jokes](https://wesbos.com/javascript/13-ajax-and-fetching-data/76-dad-jokes)
